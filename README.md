@@ -1,4 +1,4 @@
-# hisame-live-captures
+# project-hisame-assets
 
 Public crowdsourced live-stream capture repository for **不怜水Hisame** (`room_id = 1907445415`, `streamer_uid = 3707022289668908`).
 
@@ -26,7 +26,7 @@ Before accepting public PRs from forks, enable Branch Protection / Rulesets on `
 
 ## Contributing via Pull Request
 
-1. Fork this repository.
-2. Run the collector from the separate code repository (`hisame-live-collector`) with a unique `RECORDER_ID` (matching `^[a-z0-9][a-z0-9_-]{1,31}$`) and a Fine-grained PAT scoped to this fork/PRs.
+1. Fork this repository (`https://github.com/TheKismetDevil/project-hisame-assets`).
+2. Run the collector from the separate code repository (`https://github.com/TheKismetDevil/project-hisame`) with a unique `RECORDER_ID` (matching `^[a-z0-9][a-z0-9_-]{1,31}$`) and a Fine-grained PAT scoped to your fork/PRs (keep your PAT strictly in local gitignored `.env`).
 3. Each completed stream opens a PR validated by `.github/workflows/validate-pr.yml`.
 4. After manual review and merge, local archive updates pull automatically with `git pull --ff-only`.
