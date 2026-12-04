@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261204-1701_tkd_1796374892",
+  "session_dir": "20261204-1701",
+  "year_month": "2026-12",
+  "recorder_id": "tkd",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796374892,
+  "start_ms": 1796374892000,
+  "start_cst": "2026-12-04T17:01:32+08:00",
+  "end_ms": 1796383632336,
+  "end_cst": "2026-12-04T19:27:12+08:00",
+  "duration_seconds": 8740.3,
+  "last_event_ms": 1796383660574,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796383932336,
+  "sealed": true,
+  "sealed_at": "2026-12-04T11:37:13.002Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796346854000:208:2c604182",
+    "1796374723369:241:ab19ff09",
+    "1796374724486:242:52cddccc",
+    "1796374725665:243:2838acf6",
+    "1796374726665:244:0fdb57cb",
+    "1796374727654:245:9c57cde5",
+    "1796374728680:246:daa01fea",
+    "1796374729799:247:82a545bf",
+    "1796374730630:248:d9ff93a9",
+    "1796374731663:249:72693786",
+    "1796374732824:250:76b75062",
+    "1796374808460:251:f0326b43",
+    "1796374863150:252:0e096047",
+    "1796374864194:253:de69679b",
+    "1796374873297:254:eeadadfd",
+    "1796374875392:255:83dd160d",
+    "1796374887282:256:521b9fa4",
+    "1796383735241:257:a49d2a14"
+  ],
+  "claimed_offline_margins": {
+    "1796346854000:208:2c604182": "offline_paid",
+    "1796374723369:241:ab19ff09": "pre_stream",
+    "1796374724486:242:52cddccc": "pre_stream",
+    "1796374725665:243:2838acf6": "pre_stream",
+    "1796374726665:244:0fdb57cb": "pre_stream",
+    "1796374727654:245:9c57cde5": "pre_stream",
+    "1796374728680:246:daa01fea": "pre_stream",
+    "1796374729799:247:82a545bf": "pre_stream",
+    "1796374730630:248:d9ff93a9": "pre_stream",
+    "1796374731663:249:72693786": "pre_stream",
+    "1796374732824:250:76b75062": "pre_stream",
+    "1796374808460:251:f0326b43": "pre_stream",
+    "1796374863150:252:0e096047": "pre_stream",
+    "1796374864194:253:de69679b": "pre_stream",
+    "1796374873297:254:eeadadfd": "pre_stream",
+    "1796374875392:255:83dd160d": "pre_stream",
+    "1796374887282:256:521b9fa4": "pre_stream",
+    "1796383735241:257:a49d2a14": "post_stream"
+  },
+  "title": "【DV现场】mmk推荐音乐电台",
+  "title_history": [
+    "【DV现场】mmk推荐音乐电台"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796374892000,
+      "cst": "2026-12-04T17:01:32+08:00",
+      "title": "【DV现场】mmk推荐音乐电台",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 9138,
+    "laplace_events": 956,
+    "dm": 524,
+    "sticker": 357,
+    "sc": 8,
+    "guard": 0,
+    "gift": 67,
+    "parse_errors": 0,
+    "pre_stream": 16,
+    "post_stream": 1,
+    "offline_paid": 1
+  },
+  "identity_stats": {
+    "identified": 956,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 67,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 357,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 524,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 8,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796374893901,
+      "disconnected_at_ms": 1796377248083,
+      "reason": "ws_heartbeat_timeout"
+    },
+    {
+      "connected_at_ms": 1796377251923,
+      "disconnected_at_ms": 1796378900304,
+      "reason": "ws_heartbeat_timeout"
+    },
+    {
+      "connected_at_ms": 1796378903036,
+      "disconnected_at_ms": 1796380777293,
+      "reason": "ws_error"
+    },
+    {
+      "connected_at_ms": 1796380781152,
+      "disconnected_at_ms": 1796380811545,
+      "reason": "ws_error"
+    },
+    {
+      "connected_at_ms": 1796380815477,
+      "disconnected_at_ms": 1796382434652,
+      "reason": "ws_heartbeat_timeout"
+    },
+    {
+      "connected_at_ms": 1796382438028,
+      "disconnected_at_ms": 1796382513297,
+      "reason": "ws_heartbeat_timeout"
+    },
+    {
+      "connected_at_ms": 1796382516303,
+      "disconnected_at_ms": 1796382547182,
+      "reason": "ws_error"
+    },
+    {
+      "connected_at_ms": 1796382550760,
+      "disconnected_at_ms": 1796382628762,
+      "reason": "ws_heartbeat_timeout"
+    },
+    {
+      "connected_at_ms": 1796382633908,
+      "disconnected_at_ms": 1796382905982,
+      "reason": "ws_error"
+    },
+    {
+      "connected_at_ms": 1796382909767,
+      "disconnected_at_ms": 1796382940189,
+      "reason": "ws_error"
+    },
+    {
+      "connected_at_ms": 1796382943852,
+      "disconnected_at_ms": 1796383005291,
+      "reason": "ws_error"
+    },
+    {
+      "connected_at_ms": 1796383009344,
+      "disconnected_at_ms": 1796383632336,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [
+    {
+      "start_ms": 1796377248083,
+      "end_ms": 1796377251923,
+      "duration_sec": 3.8,
+      "reason": "ws_heartbeat_timeout"
+    },
+    {
+      "start_ms": 1796378900304,
+      "end_ms": 1796378903036,
+      "duration_sec": 2.7,
+      "reason": "ws_heartbeat_timeout"
+    },
+    {
+      "start_ms": 1796380777293,
+      "end_ms": 1796380781152,
+      "duration_sec": 3.9,
+      "reason": "ws_error"
+    },
+    {
+      "start_ms": 1796380811545,
+      "end_ms": 1796380815477,
+      "duration_sec": 3.9,
+      "reason": "ws_error"
+    },
+    {
+      "start_ms": 1796382434652,
+      "end_ms": 1796382438028,
+      "duration_sec": 3.4,
+      "reason": "ws_heartbeat_timeout"
+    },
+    {
+      "start_ms": 1796382513297,
+      "end_ms": 1796382516303,
+      "duration_sec": 3,
+      "reason": "ws_heartbeat_timeout"
+    },
+    {
+      "start_ms": 1796382547182,
+      "end_ms": 1796382550760,
+      "duration_sec": 3.6,
+      "reason": "ws_error"
+    },
+    {
+      "start_ms": 1796382628762,
+      "end_ms": 1796382633908,
+      "duration_sec": 5.1,
+      "reason": "ws_heartbeat_timeout"
+    },
+    {
+      "start_ms": 1796382905982,
+      "end_ms": 1796382909767,
+      "duration_sec": 3.8,
+      "reason": "ws_error"
+    },
+    {
+      "start_ms": 1796382940189,
+      "end_ms": 1796382943852,
+      "duration_sec": 3.7,
+      "reason": "ws_error"
+    },
+    {
+      "start_ms": 1796383005291,
+      "end_ms": 1796383009344,
+      "duration_sec": 4.1,
+      "reason": "ws_error"
+    }
+  ],
+  "committed_raw_seq": 9138,
+  "committed_raw_bytes": 10524724,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 71140,
+        "sha256": "d4a7c7a26f8f25060bbb1ea6aa24fba4e85b41849f7cf5a5c2b1accbce2fcd99",
+        "lines": 956
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 3437,
+        "sha256": "97c49dca6c94c3411738a7b3e14fde5a7716823a173588b9bc2f4bbc6d71bfad",
+        "lines": 147
+      }
+    }
+  }
+}
