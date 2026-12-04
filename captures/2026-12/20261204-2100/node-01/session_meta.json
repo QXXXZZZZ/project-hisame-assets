@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261204-2100_node-01_1796389217",
+  "session_dir": "20261204-2100",
+  "year_month": "2026-12",
+  "recorder_id": "node-01",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796389217,
+  "start_ms": 1796389217000,
+  "start_cst": "2026-12-04T21:00:17+08:00",
+  "end_ms": 1796420880797,
+  "end_cst": "2026-12-05T05:48:00+08:00",
+  "duration_seconds": 31663.8,
+  "last_event_ms": 1796420891754,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796421180797,
+  "sealed": true,
+  "sealed_at": "2026-12-04T21:58:02.861Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796389214965:271:fbaeedf8",
+    "1796389217298:272:62c010e0",
+    "1796420894186:273:a599f674",
+    "1796420901121:274:8b6cd2ab",
+    "1796420901501:275:72edc73c",
+    "1796420909841:276:c76eca9a",
+    "1796420916558:277:53dec3b4",
+    "1796420933217:278:64c29737",
+    "1796420936672:279:24450c73",
+    "1796420942424:280:13d2ac5b",
+    "1796420949688:281:0698bea0",
+    "1796420965843:282:1bbf9856",
+    "1796420968218:283:45c823d1",
+    "1796420976062:284:9ed39ddb",
+    "1796420977250:285:e4ae5f97",
+    "1796420985238:286:9ee77a2c",
+    "1796420988225:287:d54e767b",
+    "1796420993238:288:25919515",
+    "1796420997410:289:3ee63120",
+    "1796421001252:290:3b79d69b",
+    "1796421009216:291:a2923991",
+    "1796421018247:292:2e79b63f",
+    "1796421026219:293:dab04722",
+    "1796421032048:294:971aa299",
+    "1796421034138:295:15f6ba30",
+    "1796421042230:296:95baa6a6",
+    "1796421053349:297:027bc87c",
+    "1796421059531:298:13d0a05f",
+    "1796421065671:299:857b4c2e",
+    "1796421071790:300:06930d8c",
+    "1796421077948:301:60977ba4",
+    "1796421084072:302:c943dff0",
+    "1796421090235:303:fd5d9d82",
+    "1796421096351:304:cce852cc",
+    "1796421102418:305:a817a363",
+    "1796421108622:306:99454470"
+  ],
+  "claimed_offline_margins": {
+    "1796389214965:271:fbaeedf8": "pre_stream",
+    "1796389217298:272:62c010e0": null,
+    "1796420894186:273:a599f674": "post_stream",
+    "1796420901121:274:8b6cd2ab": "post_stream",
+    "1796420901501:275:72edc73c": "post_stream",
+    "1796420909841:276:c76eca9a": "post_stream",
+    "1796420916558:277:53dec3b4": "post_stream",
+    "1796420933217:278:64c29737": "post_stream",
+    "1796420936672:279:24450c73": "post_stream",
+    "1796420942424:280:13d2ac5b": "post_stream",
+    "1796420949688:281:0698bea0": "post_stream",
+    "1796420965843:282:1bbf9856": "post_stream",
+    "1796420968218:283:45c823d1": "post_stream",
+    "1796420976062:284:9ed39ddb": "post_stream",
+    "1796420977250:285:e4ae5f97": "post_stream",
+    "1796420985238:286:9ee77a2c": "post_stream",
+    "1796420988225:287:d54e767b": "post_stream",
+    "1796420993238:288:25919515": "post_stream",
+    "1796420997410:289:3ee63120": "post_stream",
+    "1796421001252:290:3b79d69b": "post_stream",
+    "1796421009216:291:a2923991": "post_stream",
+    "1796421018247:292:2e79b63f": "post_stream",
+    "1796421026219:293:dab04722": "post_stream",
+    "1796421032048:294:971aa299": "post_stream",
+    "1796421034138:295:15f6ba30": "post_stream",
+    "1796421042230:296:95baa6a6": "post_stream",
+    "1796421053349:297:027bc87c": "post_stream",
+    "1796421059531:298:13d0a05f": "post_stream",
+    "1796421065671:299:857b4c2e": "post_stream",
+    "1796421071790:300:06930d8c": "post_stream",
+    "1796421077948:301:60977ba4": "post_stream",
+    "1796421084072:302:c943dff0": "post_stream",
+    "1796421090235:303:fd5d9d82": "post_stream",
+    "1796421096351:304:cce852cc": "post_stream",
+    "1796421102418:305:a817a363": "post_stream",
+    "1796421108622:306:99454470": "post_stream"
+  },
+  "title": "【歌】你好我来随便唱歌",
+  "title_history": [
+    "Live_1907445415",
+    "【杂】你好我来歌杂",
+    "【歌】你好我来随便唱歌"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796389217000,
+      "cst": "2026-12-04T21:00:17+08:00",
+      "title": "Live_1907445415",
+      "area": "",
+      "source": "session_start"
+    },
+    {
+      "ts_ms": 1796389257449,
+      "cst": "2026-12-04T21:00:57+08:00",
+      "title": "【杂】你好我来歌杂",
+      "area": "虚拟日常",
+      "source": "room_info"
+    },
+    {
+      "ts_ms": 1796389922381,
+      "cst": "2026-12-04T21:12:02+08:00",
+      "title": "【歌】你好我来随便唱歌",
+      "area": "虚拟日常",
+      "source": "room_change"
+    }
+  ],
+  "counts": {
+    "raw_events": 34921,
+    "laplace_events": 7148,
+    "dm": 2165,
+    "sticker": 4427,
+    "sc": 46,
+    "guard": 12,
+    "gift": 498,
+    "parse_errors": 0,
+    "pre_stream": 1,
+    "post_stream": 34,
+    "offline_paid": 0
+  },
+  "identity_stats": {
+    "identified": 7148,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "dm": {
+        "identified": 2165,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 4427,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 498,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 46,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 12,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796389218554,
+      "disconnected_at_ms": 1796420880797,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 34921,
+  "committed_raw_bytes": 47593625,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 486443,
+        "sha256": "63a0e4d852de462ff57c10705d756d87bfb7d8e7ab8d8198b0bde6ed549541e1",
+        "lines": 7148
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 11423,
+        "sha256": "88dce63798a5515fbb64609f183bd7a7ad531c676931b525fb30494ddf39a592",
+        "lines": 529
+      }
+    }
+  }
+}
