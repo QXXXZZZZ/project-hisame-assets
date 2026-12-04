@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261204-1701_node-01_1796374892",
+  "session_dir": "20261204-1701",
+  "year_month": "2026-12",
+  "recorder_id": "node-01",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796374892,
+  "start_ms": 1796374892000,
+  "start_cst": "2026-12-04T17:01:32+08:00",
+  "end_ms": 1796383632399,
+  "end_cst": "2026-12-04T19:27:12+08:00",
+  "duration_seconds": 8740.4,
+  "last_event_ms": 1796383661146,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796383932399,
+  "sealed": true,
+  "sealed_at": "2026-12-04T11:37:12.823Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796346854000:200:001e6a53",
+    "1796374723369:233:55b4cc5f",
+    "1796374724486:234:b0f6ecc4",
+    "1796374725665:235:cd686c2d",
+    "1796374726665:236:b1b5f84c",
+    "1796374727654:237:914590a2",
+    "1796374728680:238:913061ce",
+    "1796374729799:239:48e86b4e",
+    "1796374730630:240:36ca5cc2",
+    "1796374731663:241:7bb7534e",
+    "1796374732824:242:50974fe6",
+    "1796374808460:243:d23a571f",
+    "1796374863150:244:638a99d7",
+    "1796374864194:245:4634c8e2",
+    "1796374873297:246:6e1bd3a4",
+    "1796374875392:247:a1314c06",
+    "1796374887282:248:170a4143",
+    "1796383735241:249:32f9a19b"
+  ],
+  "claimed_offline_margins": {
+    "1796346854000:200:001e6a53": "offline_paid",
+    "1796374723369:233:55b4cc5f": "pre_stream",
+    "1796374724486:234:b0f6ecc4": "pre_stream",
+    "1796374725665:235:cd686c2d": "pre_stream",
+    "1796374726665:236:b1b5f84c": "pre_stream",
+    "1796374727654:237:914590a2": "pre_stream",
+    "1796374728680:238:913061ce": "pre_stream",
+    "1796374729799:239:48e86b4e": "pre_stream",
+    "1796374730630:240:36ca5cc2": "pre_stream",
+    "1796374731663:241:7bb7534e": "pre_stream",
+    "1796374732824:242:50974fe6": "pre_stream",
+    "1796374808460:243:d23a571f": "pre_stream",
+    "1796374863150:244:638a99d7": "pre_stream",
+    "1796374864194:245:4634c8e2": "pre_stream",
+    "1796374873297:246:6e1bd3a4": "pre_stream",
+    "1796374875392:247:a1314c06": "pre_stream",
+    "1796374887282:248:170a4143": "pre_stream",
+    "1796383735241:249:32f9a19b": "post_stream"
+  },
+  "title": "【DV现场】mmk推荐音乐电台",
+  "title_history": [
+    "Live_1907445415",
+    "【DV现场】mmk推荐音乐电台"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796374892000,
+      "cst": "2026-12-04T17:01:32+08:00",
+      "title": "Live_1907445415",
+      "area": "",
+      "source": "session_start"
+    },
+    {
+      "ts_ms": 1796374901843,
+      "cst": "2026-12-04T17:01:41+08:00",
+      "title": "【DV现场】mmk推荐音乐电台",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 9506,
+    "laplace_events": 992,
+    "dm": 548,
+    "sticker": 366,
+    "sc": 8,
+    "guard": 0,
+    "gift": 70,
+    "parse_errors": 0,
+    "pre_stream": 16,
+    "post_stream": 1,
+    "offline_paid": 1
+  },
+  "identity_stats": {
+    "identified": 992,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 70,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 366,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 548,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 8,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796374893854,
+      "disconnected_at_ms": 1796383632399,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 9506,
+  "committed_raw_bytes": 10941955,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 73597,
+        "sha256": "60edf82c4ddd1b39122c29a7347809387eff0ca2563ac5e3a4146feccf0041dc",
+        "lines": 992
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 3418,
+        "sha256": "4296cc06331e233a6deb1e432171626b76b48a37f4608a1a335f03118b2e0036",
+        "lines": 147
+      }
+    }
+  }
+}
