@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261204-2100_tkd_1796389217",
+  "session_dir": "20261204-2100",
+  "year_month": "2026-12",
+  "recorder_id": "tkd",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796389217,
+  "start_ms": 1796389217000,
+  "start_cst": "2026-12-04T21:00:17+08:00",
+  "end_ms": 1796420880844,
+  "end_cst": "2026-12-05T05:48:00+08:00",
+  "duration_seconds": 31663.8,
+  "last_event_ms": 1796420891801,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796421180844,
+  "sealed": true,
+  "sealed_at": "2026-12-04T21:58:05.406Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796389214965:279:e0f35658",
+    "1796389217298:280:94f44ea5",
+    "1796420894186:281:a08a7371",
+    "1796420901121:282:e50c1316",
+    "1796420901501:283:9b3ae36f",
+    "1796420909841:284:e8ab1d0c",
+    "1796420916558:285:33c021d1",
+    "1796420933217:286:30c672b4",
+    "1796420936672:287:ee9bf765",
+    "1796420942424:288:933557be",
+    "1796420949688:289:1e26a9d1",
+    "1796420965843:290:2395e707",
+    "1796420968218:291:d01b5a1e",
+    "1796420976062:292:6565ffae",
+    "1796420977250:293:fb0952a9",
+    "1796420985238:294:48797e0e",
+    "1796420988225:295:24a2087f",
+    "1796420993238:296:110b4216",
+    "1796420997410:297:35d6b2f7",
+    "1796421001252:298:fefc7717",
+    "1796421009216:299:1e410698",
+    "1796421018247:300:4ab11018",
+    "1796421026219:301:0664c719",
+    "1796421032048:302:ad360b03",
+    "1796421034138:303:39417273",
+    "1796421042230:304:1461bde1",
+    "1796421053349:305:ce68f792",
+    "1796421059531:306:e1d6b569",
+    "1796421065671:307:9d7f4a10",
+    "1796421071790:308:5ba91f88",
+    "1796421077948:309:b1bdfd8e",
+    "1796421084072:310:c1c3f914",
+    "1796421090235:311:4a61955c",
+    "1796421096351:312:fb2ca438",
+    "1796421102418:313:5d527bf0",
+    "1796421108622:314:107b3b83"
+  ],
+  "claimed_offline_margins": {
+    "1796389214965:279:e0f35658": "pre_stream",
+    "1796389217298:280:94f44ea5": null,
+    "1796420894186:281:a08a7371": "post_stream",
+    "1796420901121:282:e50c1316": "post_stream",
+    "1796420901501:283:9b3ae36f": "post_stream",
+    "1796420909841:284:e8ab1d0c": "post_stream",
+    "1796420916558:285:33c021d1": "post_stream",
+    "1796420933217:286:30c672b4": "post_stream",
+    "1796420936672:287:ee9bf765": "post_stream",
+    "1796420942424:288:933557be": "post_stream",
+    "1796420949688:289:1e26a9d1": "post_stream",
+    "1796420965843:290:2395e707": "post_stream",
+    "1796420968218:291:d01b5a1e": "post_stream",
+    "1796420976062:292:6565ffae": "post_stream",
+    "1796420977250:293:fb0952a9": "post_stream",
+    "1796420985238:294:48797e0e": "post_stream",
+    "1796420988225:295:24a2087f": "post_stream",
+    "1796420993238:296:110b4216": "post_stream",
+    "1796420997410:297:35d6b2f7": "post_stream",
+    "1796421001252:298:fefc7717": "post_stream",
+    "1796421009216:299:1e410698": "post_stream",
+    "1796421018247:300:4ab11018": "post_stream",
+    "1796421026219:301:0664c719": "post_stream",
+    "1796421032048:302:ad360b03": "post_stream",
+    "1796421034138:303:39417273": "post_stream",
+    "1796421042230:304:1461bde1": "post_stream",
+    "1796421053349:305:ce68f792": "post_stream",
+    "1796421059531:306:e1d6b569": "post_stream",
+    "1796421065671:307:9d7f4a10": "post_stream",
+    "1796421071790:308:5ba91f88": "post_stream",
+    "1796421077948:309:b1bdfd8e": "post_stream",
+    "1796421084072:310:c1c3f914": "post_stream",
+    "1796421090235:311:4a61955c": "post_stream",
+    "1796421096351:312:fb2ca438": "post_stream",
+    "1796421102418:313:5d527bf0": "post_stream",
+    "1796421108622:314:107b3b83": "post_stream"
+  },
+  "title": "【歌】你好我来随便唱歌",
+  "title_history": [
+    "【杂】你好我来歌杂",
+    "【歌】你好我来随便唱歌"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796389217000,
+      "cst": "2026-12-04T21:00:17+08:00",
+      "title": "【杂】你好我来歌杂",
+      "area": "虚拟日常",
+      "source": "room_info"
+    },
+    {
+      "ts_ms": 1796389922470,
+      "cst": "2026-12-04T21:12:02+08:00",
+      "title": "【歌】你好我来随便唱歌",
+      "area": "虚拟日常",
+      "source": "room_change"
+    }
+  ],
+  "counts": {
+    "raw_events": 34850,
+    "laplace_events": 7132,
+    "dm": 2161,
+    "sticker": 4416,
+    "sc": 46,
+    "guard": 12,
+    "gift": 497,
+    "parse_errors": 0,
+    "pre_stream": 1,
+    "post_stream": 34,
+    "offline_paid": 0
+  },
+  "identity_stats": {
+    "identified": 7132,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "dm": {
+        "identified": 2161,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 4416,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 497,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 46,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 12,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796389218601,
+      "disconnected_at_ms": 1796392271010,
+      "reason": "ws_error"
+    },
+    {
+      "connected_at_ms": 1796392274828,
+      "disconnected_at_ms": 1796392994053,
+      "reason": "ws_heartbeat_timeout"
+    },
+    {
+      "connected_at_ms": 1796392997298,
+      "disconnected_at_ms": 1796406350499,
+      "reason": "ws_error"
+    },
+    {
+      "connected_at_ms": 1796406354541,
+      "disconnected_at_ms": 1796420880844,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [
+    {
+      "start_ms": 1796392271010,
+      "end_ms": 1796392274828,
+      "duration_sec": 3.8,
+      "reason": "ws_error"
+    },
+    {
+      "start_ms": 1796392994053,
+      "end_ms": 1796392997298,
+      "duration_sec": 3.2,
+      "reason": "ws_heartbeat_timeout"
+    },
+    {
+      "start_ms": 1796406350499,
+      "end_ms": 1796406354541,
+      "duration_sec": 4,
+      "reason": "ws_error"
+    }
+  ],
+  "committed_raw_seq": 34850,
+  "committed_raw_bytes": 47491154,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 485283,
+        "sha256": "57adce43cbf7175c595c602e8c128cd31e9556c8f43dbc625bca8c423d3d9f79",
+        "lines": 7132
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 11428,
+        "sha256": "8f51b9a1a1f9e04f9f3fd1bf4f2aaff91ca8878fa53b862cf52af6fa3891f8a9",
+        "lines": 529
+      }
+    }
+  }
+}
