@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261206-1404_moefrog_1796537086",
+  "session_dir": "20261206-1404",
+  "year_month": "2026-12",
+  "recorder_id": "moefrog",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796537086,
+  "start_ms": 1796537086000,
+  "start_cst": "2026-12-06T14:04:46+08:00",
+  "end_ms": 1796551920849,
+  "end_cst": "2026-12-06T18:12:00+08:00",
+  "duration_seconds": 14834.8,
+  "last_event_ms": 1796551927372,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796552220849,
+  "sealed": true,
+  "sealed_at": "2026-12-06T10:22:01.162Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796536796046:58:2d6fd64e",
+    "1796536825586:59:9872039f",
+    "1796536865143:60:75784979",
+    "1796537046842:61:0c1cbe61",
+    "1796537077487:62:235b3a98",
+    "1796537080469:63:24fa4f75"
+  ],
+  "claimed_offline_margins": {
+    "1796536796046:58:2d6fd64e": "pre_stream",
+    "1796536825586:59:9872039f": "pre_stream",
+    "1796536865143:60:75784979": "pre_stream",
+    "1796537046842:61:0c1cbe61": "pre_stream",
+    "1796537077487:62:235b3a98": "pre_stream",
+    "1796537080469:63:24fa4f75": "pre_stream"
+  },
+  "title": "【杂】悠悠闲闲午后时光",
+  "title_history": [
+    "【杂】悠悠闲闲午后时光"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796537086000,
+      "cst": "2026-12-06T14:04:46+08:00",
+      "title": "【杂】悠悠闲闲午后时光",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 17367,
+    "laplace_events": 3106,
+    "dm": 1664,
+    "sticker": 1276,
+    "sc": 10,
+    "guard": 6,
+    "gift": 150,
+    "parse_errors": 0,
+    "pre_stream": 6,
+    "post_stream": 0,
+    "offline_paid": 0
+  },
+  "identity_stats": {
+    "identified": 3106,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "sticker": {
+        "identified": 1276,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1664,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 150,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 6,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 10,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796537086990,
+      "disconnected_at_ms": 1796551920849,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 17367,
+  "committed_raw_bytes": 22198421,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 229227,
+        "sha256": "5bdcec0364762b70e31a263990afdb6acc8aec0728fe5d2465e1769cdd9c9c7b",
+        "lines": 3106
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 5649,
+        "sha256": "d37fd9b2d29f6d6f4ec6fc74062e075944b88d40d87a60d913a10c2b3dd82661",
+        "lines": 249
+      }
+    }
+  }
+}
