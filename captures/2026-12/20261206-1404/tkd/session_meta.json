@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261206-1404_tkd_1796537086",
+  "session_dir": "20261206-1404",
+  "year_month": "2026-12",
+  "recorder_id": "tkd",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796537086,
+  "start_ms": 1796537086000,
+  "start_cst": "2026-12-06T14:04:46+08:00",
+  "end_ms": 1796551920909,
+  "end_cst": "2026-12-06T18:12:00+08:00",
+  "duration_seconds": 14834.9,
+  "last_event_ms": 1796551943519,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796552220909,
+  "sealed": true,
+  "sealed_at": "2026-12-06T10:22:01.513Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796421482000:315:c2bc9683",
+    "1796424627000:337:b13d992f",
+    "1796473766000:469:744d0ec0",
+    "1796486622000:518:51dd20be",
+    "1796486622000:519:0b84ce43",
+    "1796486660000:520:3269891f",
+    "1796486660000:521:f8e60993",
+    "1796536796046:728:de200a62",
+    "1796536825586:729:bde004c9",
+    "1796536865143:730:c4689c23",
+    "1796537046842:731:c21dc5de",
+    "1796537077487:732:69e90eac",
+    "1796537080469:733:90270f49"
+  ],
+  "claimed_offline_margins": {
+    "1796421482000:315:c2bc9683": "offline_paid",
+    "1796424627000:337:b13d992f": "offline_paid",
+    "1796473766000:469:744d0ec0": "offline_paid",
+    "1796486622000:518:51dd20be": "offline_paid",
+    "1796486622000:519:0b84ce43": "offline_paid",
+    "1796486660000:520:3269891f": "offline_paid",
+    "1796486660000:521:f8e60993": "offline_paid",
+    "1796536796046:728:de200a62": "pre_stream",
+    "1796536825586:729:bde004c9": "pre_stream",
+    "1796536865143:730:c4689c23": "pre_stream",
+    "1796537046842:731:c21dc5de": "pre_stream",
+    "1796537077487:732:69e90eac": "pre_stream",
+    "1796537080469:733:90270f49": "pre_stream"
+  },
+  "title": "【杂】悠悠闲闲午后时光",
+  "title_history": [
+    "【杂】悠悠闲闲午后时光"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796537086000,
+      "cst": "2026-12-06T14:04:46+08:00",
+      "title": "【杂】悠悠闲闲午后时光",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 17391,
+    "laplace_events": 3113,
+    "dm": 1664,
+    "sticker": 1276,
+    "sc": 10,
+    "guard": 10,
+    "gift": 153,
+    "parse_errors": 0,
+    "pre_stream": 6,
+    "post_stream": 0,
+    "offline_paid": 7
+  },
+  "identity_stats": {
+    "identified": 3113,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 153,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 10,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 1276,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1664,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 10,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796537087114,
+      "disconnected_at_ms": 1796551920909,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 17391,
+  "committed_raw_bytes": 22227213,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 230137,
+        "sha256": "c8e68c7701fa80d7983879d8ef35289bb0e17d5fda2e53469c50981a529db648",
+        "lines": 3113
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 5649,
+        "sha256": "a2ad9020f3c45ae36976819e34dc87fdca1b059df672b8b6fc32c55c188da68f",
+        "lines": 249
+      }
+    }
+  }
+}
