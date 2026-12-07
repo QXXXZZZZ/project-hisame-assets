@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261207-2105_tkd_1796648701",
+  "session_dir": "20261207-2105",
+  "year_month": "2026-12",
+  "recorder_id": "tkd",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796648701,
+  "start_ms": 1796648701000,
+  "start_cst": "2026-12-07T21:05:01+08:00",
+  "end_ms": 1796658573972,
+  "end_cst": "2026-12-07T23:49:33+08:00",
+  "duration_seconds": 9873,
+  "last_event_ms": 1796658594226,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796658873972,
+  "sealed": true,
+  "sealed_at": "2026-12-07T15:59:34.414Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796648397538:973:b2a59ad9",
+    "1796648409286:974:0f333485",
+    "1796648440885:975:4aceedb5",
+    "1796648468002:976:32bdabea",
+    "1796648487086:977:e89d29df",
+    "1796648486996:978:98da703a",
+    "1796648500432:979:b4a5cfcc",
+    "1796648500177:980:699e2abf",
+    "1796648532044:981:3f1826db",
+    "1796648574007:982:7560372d",
+    "1796648638251:983:fbd44199",
+    "1796648701350:984:4642fe71"
+  ],
+  "claimed_offline_margins": {
+    "1796648397538:973:b2a59ad9": "pre_stream",
+    "1796648409286:974:0f333485": "pre_stream",
+    "1796648440885:975:4aceedb5": "pre_stream",
+    "1796648468002:976:32bdabea": "pre_stream",
+    "1796648487086:977:e89d29df": "pre_stream",
+    "1796648486996:978:98da703a": "pre_stream",
+    "1796648500432:979:b4a5cfcc": "pre_stream",
+    "1796648500177:980:699e2abf": "pre_stream",
+    "1796648532044:981:3f1826db": "pre_stream",
+    "1796648574007:982:7560372d": "pre_stream",
+    "1796648638251:983:fbd44199": "pre_stream",
+    "1796648701350:984:4642fe71": null
+  },
+  "title": "大雪。",
+  "title_history": [
+    "大雪。"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796648701000,
+      "cst": "2026-12-07T21:05:01+08:00",
+      "title": "大雪。",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 13009,
+    "laplace_events": 2872,
+    "dm": 1535,
+    "sticker": 1162,
+    "sc": 21,
+    "guard": 2,
+    "gift": 152,
+    "parse_errors": 0,
+    "pre_stream": 11,
+    "post_stream": 0,
+    "offline_paid": 0
+  },
+  "identity_stats": {
+    "identified": 2872,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "sticker": {
+        "identified": 1162,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1535,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 152,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 21,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 2,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796648702475,
+      "disconnected_at_ms": 1796649628809,
+      "reason": "ws_heartbeat_timeout"
+    },
+    {
+      "connected_at_ms": 1796650372734,
+      "disconnected_at_ms": 1796658573972,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [
+    {
+      "start_ms": 1796649628809,
+      "end_ms": 1796650372734,
+      "duration_sec": 743.9,
+      "reason": "ws_heartbeat_timeout"
+    }
+  ],
+  "committed_raw_seq": 13009,
+  "committed_raw_bytes": 17817017,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 208670,
+        "sha256": "10bb0cfbe2110f2ecd1c54a9fefcdeeb605f103698718466037875bc5b64522c",
+        "lines": 2872
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 3511,
+        "sha256": "96a9caaf2aff493189e306cf717cd7220b7331d439b4733c618d9eff93ac6898",
+        "lines": 153
+      }
+    }
+  }
+}
