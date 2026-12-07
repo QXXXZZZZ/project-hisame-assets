@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261207-2105_moefrog_1796648701",
+  "session_dir": "20261207-2105",
+  "year_month": "2026-12",
+  "recorder_id": "moefrog",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796648701,
+  "start_ms": 1796648701000,
+  "start_cst": "2026-12-07T21:05:01+08:00",
+  "end_ms": 1796658573842,
+  "end_cst": "2026-12-07T23:49:33+08:00",
+  "duration_seconds": 9872.8,
+  "last_event_ms": 1796658576793,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796658873842,
+  "sealed": true,
+  "sealed_at": "2026-12-07T15:59:34.565Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796648397538:303:17aba1c3",
+    "1796648409286:304:7a3f2808",
+    "1796648440885:305:9e4e2811",
+    "1796648468002:306:587dbf80",
+    "1796648487086:307:fb2a5af8",
+    "1796648486996:308:43280412",
+    "1796648500432:309:f16158c6",
+    "1796648500177:310:cdb9e6e2",
+    "1796648532044:311:077ed955",
+    "1796648574007:312:0d80cc3d",
+    "1796648638251:313:b961e31e",
+    "1796648701350:314:841090b2",
+    "1796658576601:315:54a42100",
+    "1796658591231:316:6e547bef"
+  ],
+  "claimed_offline_margins": {
+    "1796648397538:303:17aba1c3": "pre_stream",
+    "1796648409286:304:7a3f2808": "pre_stream",
+    "1796648440885:305:9e4e2811": "pre_stream",
+    "1796648468002:306:587dbf80": "pre_stream",
+    "1796648487086:307:fb2a5af8": "pre_stream",
+    "1796648486996:308:43280412": "pre_stream",
+    "1796648500432:309:f16158c6": "pre_stream",
+    "1796648500177:310:cdb9e6e2": "pre_stream",
+    "1796648532044:311:077ed955": "pre_stream",
+    "1796648574007:312:0d80cc3d": "pre_stream",
+    "1796648638251:313:b961e31e": "pre_stream",
+    "1796648701350:314:841090b2": null,
+    "1796658576601:315:54a42100": "post_stream",
+    "1796658591231:316:6e547bef": "post_stream"
+  },
+  "title": "大雪。",
+  "title_history": [
+    "大雪。"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796648701000,
+      "cst": "2026-12-07T21:05:01+08:00",
+      "title": "大雪。",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 14424,
+    "laplace_events": 3248,
+    "dm": 1751,
+    "sticker": 1292,
+    "sc": 26,
+    "guard": 2,
+    "gift": 177,
+    "parse_errors": 0,
+    "pre_stream": 11,
+    "post_stream": 2,
+    "offline_paid": 0
+  },
+  "identity_stats": {
+    "identified": 3248,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "sticker": {
+        "identified": 1292,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1751,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 177,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 26,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 2,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796648702378,
+      "disconnected_at_ms": 1796658573842,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 14424,
+  "committed_raw_bytes": 19881635,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 236439,
+        "sha256": "0c4b53a4b8e01d03e88b1af795816f6a9c3e0a4ae6f59c642cba320511f3d4cc",
+        "lines": 3248
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 3788,
+        "sha256": "fdfa582c84215b47df4596e582eb8a7244f807eb2b39c92f5ace2cd726545fe4",
+        "lines": 165
+      }
+    }
+  }
+}
