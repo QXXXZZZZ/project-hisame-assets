@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261208-1406_moefrog_1796709981",
+  "session_dir": "20261208-1406",
+  "year_month": "2026-12",
+  "recorder_id": "moefrog",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796709981,
+  "start_ms": 1796709981000,
+  "start_cst": "2026-12-08T14:06:21+08:00",
+  "end_ms": 1796724140045,
+  "end_cst": "2026-12-08T18:02:20+08:00",
+  "duration_seconds": 14159,
+  "last_event_ms": 1796724143988,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796724440045,
+  "sealed": true,
+  "sealed_at": "2026-12-08T10:12:20.737Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796659231000:318:d121fb22",
+    "1796659231000:319:f32d2f30",
+    "1796709619968:500:3c6664ac",
+    "1796709677152:501:05ee56ab",
+    "1796709690275:502:11bb1d33",
+    "1796709778760:503:a3a3fb13",
+    "1796709791946:504:ddd3c769",
+    "1796709798977:505:68119c54",
+    "1796709805536:506:9523cd0b",
+    "1796709870134:507:a6929e54",
+    "1796709875102:508:ae204bcd",
+    "1796709879713:509:ae87ab46",
+    "1796709927576:510:ab3b4716",
+    "1796709956877:511:a505666c",
+    "1796724146000:512:012d1a28",
+    "1796724146225:513:c8f1d918",
+    "1796724146371:514:0876e8fd",
+    "1796724150039:515:aad6b3f3",
+    "1796724150963:516:4c983d4e",
+    "1796724157605:517:65d52500",
+    "1796724161605:518:88c1bea9",
+    "1796724224120:519:e728b6b0"
+  ],
+  "claimed_offline_margins": {
+    "1796659231000:318:d121fb22": "offline_paid",
+    "1796659231000:319:f32d2f30": "offline_paid",
+    "1796709619968:500:3c6664ac": "pre_stream",
+    "1796709677152:501:05ee56ab": "pre_stream",
+    "1796709690275:502:11bb1d33": "pre_stream",
+    "1796709778760:503:a3a3fb13": "pre_stream",
+    "1796709791946:504:ddd3c769": "pre_stream",
+    "1796709798977:505:68119c54": "pre_stream",
+    "1796709805536:506:9523cd0b": "pre_stream",
+    "1796709870134:507:a6929e54": "pre_stream",
+    "1796709875102:508:ae204bcd": "pre_stream",
+    "1796709879713:509:ae87ab46": "pre_stream",
+    "1796709927576:510:ab3b4716": "pre_stream",
+    "1796709956877:511:a505666c": "pre_stream",
+    "1796724146000:512:012d1a28": "post_stream",
+    "1796724146225:513:c8f1d918": "post_stream",
+    "1796724146371:514:0876e8fd": "post_stream",
+    "1796724150039:515:aad6b3f3": "post_stream",
+    "1796724150963:516:4c983d4e": "post_stream",
+    "1796724157605:517:65d52500": "post_stream",
+    "1796724161605:518:88c1bea9": "post_stream",
+    "1796724224120:519:e728b6b0": "post_stream"
+  },
+  "title": "【杂】舒舒服服午后时光",
+  "title_history": [
+    "【杂】舒舒服服午后时光"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796709981000,
+      "cst": "2026-12-08T14:06:21+08:00",
+      "title": "【杂】舒舒服服午后时光",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 14474,
+    "laplace_events": 1731,
+    "dm": 1004,
+    "sticker": 637,
+    "sc": 8,
+    "guard": 2,
+    "gift": 80,
+    "parse_errors": 0,
+    "pre_stream": 12,
+    "post_stream": 8,
+    "offline_paid": 2
+  },
+  "identity_stats": {
+    "identified": 1731,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "guard": {
+        "identified": 2,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 637,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1004,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 80,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 8,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796709981787,
+      "disconnected_at_ms": 1796724140045,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 14474,
+  "committed_raw_bytes": 16905926,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 126679,
+        "sha256": "69b0886fbeda977f8ddcc29f50786850ba97f7dccefa2d85533101a69dd3f242",
+        "lines": 1731
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 5368,
+        "sha256": "bcf5f511edebfd80743222b25a737ab5973df7df7d2c59abd883b4e375f3ab75",
+        "lines": 237
+      }
+    }
+  }
+}
