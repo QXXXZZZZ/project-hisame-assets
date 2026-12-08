@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261209-0226_node-01_1796754379",
+  "session_dir": "20261209-0226",
+  "year_month": "2026-12",
+  "recorder_id": "node-01",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796754379,
+  "start_ms": 1796754379000,
+  "start_cst": "2026-12-09T02:26:19+08:00",
+  "end_ms": 1796759386302,
+  "end_cst": "2026-12-09T03:49:46+08:00",
+  "duration_seconds": 5007.3,
+  "last_event_ms": 1796759405265,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796759686302,
+  "sealed": true,
+  "sealed_at": "2026-12-08T19:59:46.696Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796724938000:1172:c2f27c2f",
+    "1796724988000:1173:55f4f6ff",
+    "1796727977000:1184:b774949a",
+    "1796732534000:1205:96e8aea9",
+    "1796745961000:1253:5ee1a565",
+    "1796746090000:1272:8dcb7e19",
+    "1796746090000:1273:c3cf4710",
+    "1796753534000:1346:48405f7f",
+    "1796753828822:1350:19ded7c7",
+    "1796753944106:1351:4de923a1",
+    "1796754206220:1352:65439992",
+    "1796754229257:1353:1f6ec27d",
+    "1796754234899:1354:8806d4de",
+    "1796754239573:1355:0399b2c9",
+    "1796754244716:1356:7db2eb87",
+    "1796754245126:1357:44ecd736",
+    "1796754255673:1358:a49173ee",
+    "1796754264762:1359:e1234cd7",
+    "1796754292067:1360:1dfb9415",
+    "1796754326029:1361:7e229de9",
+    "1796754358143:1362:14a38457",
+    "1796759418524:1363:1ddfe198"
+  ],
+  "claimed_offline_margins": {
+    "1796724938000:1172:c2f27c2f": "offline_paid",
+    "1796724988000:1173:55f4f6ff": "offline_paid",
+    "1796727977000:1184:b774949a": "offline_paid",
+    "1796732534000:1205:96e8aea9": "offline_paid",
+    "1796745961000:1253:5ee1a565": "offline_paid",
+    "1796746090000:1272:8dcb7e19": "offline_paid",
+    "1796746090000:1273:c3cf4710": "offline_paid",
+    "1796753534000:1346:48405f7f": "offline_paid",
+    "1796753828822:1350:19ded7c7": "pre_stream",
+    "1796753944106:1351:4de923a1": "pre_stream",
+    "1796754206220:1352:65439992": "pre_stream",
+    "1796754229257:1353:1f6ec27d": "pre_stream",
+    "1796754234899:1354:8806d4de": "pre_stream",
+    "1796754239573:1355:0399b2c9": "pre_stream",
+    "1796754244716:1356:7db2eb87": "pre_stream",
+    "1796754245126:1357:44ecd736": "pre_stream",
+    "1796754255673:1358:a49173ee": "pre_stream",
+    "1796754264762:1359:e1234cd7": "pre_stream",
+    "1796754292067:1360:1dfb9415": "pre_stream",
+    "1796754326029:1361:7e229de9": "pre_stream",
+    "1796754358143:1362:14a38457": "pre_stream",
+    "1796759418524:1363:1ddfe198": "post_stream"
+  },
+  "title": "【唱】30min精品小唱",
+  "title_history": [
+    "Live_1907445415",
+    "【唱】30min精品小唱"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796754379000,
+      "cst": "2026-12-09T02:26:19+08:00",
+      "title": "Live_1907445415",
+      "area": "",
+      "source": "session_start"
+    },
+    {
+      "ts_ms": 1796754411367,
+      "cst": "2026-12-09T02:26:51+08:00",
+      "title": "【唱】30min精品小唱",
+      "area": "虚拟Singer",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 6988,
+    "laplace_events": 1477,
+    "dm": 451,
+    "sticker": 900,
+    "sc": 4,
+    "guard": 6,
+    "gift": 116,
+    "parse_errors": 0,
+    "pre_stream": 13,
+    "post_stream": 1,
+    "offline_paid": 8
+  },
+  "identity_stats": {
+    "identified": 1477,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 116,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 6,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 451,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 900,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 4,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796754380772,
+      "disconnected_at_ms": 1796759386302,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 6988,
+  "committed_raw_bytes": 9109709,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 104365,
+        "sha256": "ab7e9fff702ecf5db7c1861b86bb3dc50fcdc36ed7a77e0764331a2756738778",
+        "lines": 1477
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 2029,
+        "sha256": "7ab27db49c76b1c3a706b8caf753f99d63a466d65defb7b6541ea1567d77a890",
+        "lines": 85
+      }
+    }
+  }
+}
