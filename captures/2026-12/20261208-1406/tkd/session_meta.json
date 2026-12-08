@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261208-1406_tkd_1796709981",
+  "session_dir": "20261208-1406",
+  "year_month": "2026-12",
+  "recorder_id": "tkd",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796709981,
+  "start_ms": 1796709981000,
+  "start_cst": "2026-12-08T14:06:21+08:00",
+  "end_ms": 1796724140037,
+  "end_cst": "2026-12-08T18:02:20+08:00",
+  "duration_seconds": 14159,
+  "last_event_ms": 1796724148839,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796724440037,
+  "sealed": true,
+  "sealed_at": "2026-12-08T10:12:21.304Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796659231000:986:8ab045a7",
+    "1796659231000:987:d19ac0a1",
+    "1796709619968:1168:7445e2f0",
+    "1796709677152:1169:f63ea89a",
+    "1796709690275:1170:4177f59b",
+    "1796709778760:1171:4d0a7e51",
+    "1796709791946:1172:9e09d455",
+    "1796709798977:1173:cc85739b",
+    "1796709805536:1174:8e89c59c",
+    "1796709870134:1175:c77f8760",
+    "1796709875102:1176:b2bb2afa",
+    "1796709879713:1177:6df78a9f",
+    "1796709927576:1178:3ef59fc9",
+    "1796709956877:1179:cf164c3e",
+    "1796724150039:1180:75e4709e",
+    "1796724150963:1181:1ca84198",
+    "1796724157605:1182:c52ebb5f",
+    "1796724161605:1183:8e32982a",
+    "1796724224120:1184:2fc85cd9"
+  ],
+  "claimed_offline_margins": {
+    "1796659231000:986:8ab045a7": "offline_paid",
+    "1796659231000:987:d19ac0a1": "offline_paid",
+    "1796709619968:1168:7445e2f0": "pre_stream",
+    "1796709677152:1169:f63ea89a": "pre_stream",
+    "1796709690275:1170:4177f59b": "pre_stream",
+    "1796709778760:1171:4d0a7e51": "pre_stream",
+    "1796709791946:1172:9e09d455": "pre_stream",
+    "1796709798977:1173:cc85739b": "pre_stream",
+    "1796709805536:1174:8e89c59c": "pre_stream",
+    "1796709870134:1175:c77f8760": "pre_stream",
+    "1796709875102:1176:b2bb2afa": "pre_stream",
+    "1796709879713:1177:6df78a9f": "pre_stream",
+    "1796709927576:1178:3ef59fc9": "pre_stream",
+    "1796709956877:1179:cf164c3e": "pre_stream",
+    "1796724150039:1180:75e4709e": "post_stream",
+    "1796724150963:1181:1ca84198": "post_stream",
+    "1796724157605:1182:c52ebb5f": "post_stream",
+    "1796724161605:1183:8e32982a": "post_stream",
+    "1796724224120:1184:2fc85cd9": "post_stream"
+  },
+  "title": "【杂】舒舒服服午后时光",
+  "title_history": [
+    "【杂】舒舒服服午后时光"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796709981000,
+      "cst": "2026-12-08T14:06:21+08:00",
+      "title": "【杂】舒舒服服午后时光",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 14475,
+    "laplace_events": 1731,
+    "dm": 1004,
+    "sticker": 637,
+    "sc": 8,
+    "guard": 2,
+    "gift": 80,
+    "parse_errors": 0,
+    "pre_stream": 12,
+    "post_stream": 5,
+    "offline_paid": 2
+  },
+  "identity_stats": {
+    "identified": 1731,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "guard": {
+        "identified": 2,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 637,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1004,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 80,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 8,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796709981872,
+      "disconnected_at_ms": 1796724140037,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 14475,
+  "committed_raw_bytes": 16909976,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 126776,
+        "sha256": "23a3cba03e31802b697bc66843f369db2659db374d241dc2f5dc78ed3b3a34be",
+        "lines": 1731
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 5370,
+        "sha256": "b3effabe0460546eba53c3f3c43c8365245966c8c391212e64dcf4a9197b7f2b",
+        "lines": 237
+      }
+    }
+  }
+}
