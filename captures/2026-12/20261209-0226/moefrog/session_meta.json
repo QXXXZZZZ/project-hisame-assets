@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261209-0226_moefrog_1796754379",
+  "session_dir": "20261209-0226",
+  "year_month": "2026-12",
+  "recorder_id": "moefrog",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796754379,
+  "start_ms": 1796754379000,
+  "start_cst": "2026-12-09T02:26:19+08:00",
+  "end_ms": 1796759386207,
+  "end_cst": "2026-12-09T03:49:46+08:00",
+  "duration_seconds": 5007.2,
+  "last_event_ms": 1796759414274,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796759686207,
+  "sealed": true,
+  "sealed_at": "2026-12-08T19:59:46.527Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796724938000:520:62a48771",
+    "1796724988000:521:c4c62e92",
+    "1796727977000:532:60552125",
+    "1796732534000:553:ab2761c8",
+    "1796745961000:601:219d3d24",
+    "1796746090000:620:4dcd63e3",
+    "1796746090000:621:7dbd951f",
+    "1796753534000:694:2117e794",
+    "1796753828822:698:214e6612",
+    "1796753944106:699:f8718fa9",
+    "1796754206220:700:55ba6d32",
+    "1796754229257:701:2f77c8ec",
+    "1796754234899:702:cc3caf9e",
+    "1796754239573:703:f5da7f51",
+    "1796754244716:704:23b725e7",
+    "1796754245126:705:407e81c1",
+    "1796754255673:706:5ab93a0e",
+    "1796754264762:707:8fef6636",
+    "1796754292067:708:c276d71c",
+    "1796754326029:709:7aef6b24",
+    "1796754358143:710:91d9c497",
+    "1796759418524:711:1c1f5aef"
+  ],
+  "claimed_offline_margins": {
+    "1796724938000:520:62a48771": "offline_paid",
+    "1796724988000:521:c4c62e92": "offline_paid",
+    "1796727977000:532:60552125": "offline_paid",
+    "1796732534000:553:ab2761c8": "offline_paid",
+    "1796745961000:601:219d3d24": "offline_paid",
+    "1796746090000:620:4dcd63e3": "offline_paid",
+    "1796746090000:621:7dbd951f": "offline_paid",
+    "1796753534000:694:2117e794": "offline_paid",
+    "1796753828822:698:214e6612": "pre_stream",
+    "1796753944106:699:f8718fa9": "pre_stream",
+    "1796754206220:700:55ba6d32": "pre_stream",
+    "1796754229257:701:2f77c8ec": "pre_stream",
+    "1796754234899:702:cc3caf9e": "pre_stream",
+    "1796754239573:703:f5da7f51": "pre_stream",
+    "1796754244716:704:23b725e7": "pre_stream",
+    "1796754245126:705:407e81c1": "pre_stream",
+    "1796754255673:706:5ab93a0e": "pre_stream",
+    "1796754264762:707:8fef6636": "pre_stream",
+    "1796754292067:708:c276d71c": "pre_stream",
+    "1796754326029:709:7aef6b24": "pre_stream",
+    "1796754358143:710:91d9c497": "pre_stream",
+    "1796759418524:711:1c1f5aef": "post_stream"
+  },
+  "title": "【唱】30min精品小唱",
+  "title_history": [
+    "【杂】舒舒服服午后时光",
+    "【唱】30min精品小唱"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796754379000,
+      "cst": "2026-12-09T02:26:19+08:00",
+      "title": "【杂】舒舒服服午后时光",
+      "area": "虚拟Singer",
+      "source": "room_info"
+    },
+    {
+      "ts_ms": 1796754430952,
+      "cst": "2026-12-09T02:27:10+08:00",
+      "title": "【唱】30min精品小唱",
+      "area": "虚拟Singer",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 6993,
+    "laplace_events": 1477,
+    "dm": 451,
+    "sticker": 900,
+    "sc": 4,
+    "guard": 6,
+    "gift": 116,
+    "parse_errors": 0,
+    "pre_stream": 13,
+    "post_stream": 1,
+    "offline_paid": 8
+  },
+  "identity_stats": {
+    "identified": 1477,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 116,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 6,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 451,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 900,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 4,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796754380273,
+      "disconnected_at_ms": 1796759386207,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 6993,
+  "committed_raw_bytes": 9116048,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 104211,
+        "sha256": "8124983855e98fcf56518503fc42497f78946d2b17b981e3d12ce5e044a22715",
+        "lines": 1477
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 2028,
+        "sha256": "43cb47874f6dd009d63171183ceabe2be9313f135b5ddae35161ab1aeca14ca6",
+        "lines": 85
+      }
+    }
+  }
+}
