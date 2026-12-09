@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261209-1231_tkd_1796790667",
+  "session_dir": "20261209-1231",
+  "year_month": "2026-12",
+  "recorder_id": "tkd",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796790667,
+  "start_ms": 1796790667000,
+  "start_cst": "2026-12-09T12:31:07+08:00",
+  "end_ms": 1796796221405,
+  "end_cst": "2026-12-09T14:03:41+08:00",
+  "duration_seconds": 5554.4,
+  "last_event_ms": 1796796239561,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796796521405,
+  "sealed": true,
+  "sealed_at": "2026-12-09T06:13:42.268Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796759859000:1377:473b2feb",
+    "1796790422852:1434:fa1d5fcd",
+    "1796790646202:1435:9dcafced",
+    "1796790653566:1436:11a27337",
+    "1796790659028:1437:73e372b0",
+    "1796796241843:1438:6ecc628c",
+    "1796796265421:1439:53d8c44d",
+    "1796796358360:1440:dacd064a",
+    "1796796368653:1441:d090c2a5"
+  ],
+  "claimed_offline_margins": {
+    "1796759859000:1377:473b2feb": "offline_paid",
+    "1796790422852:1434:fa1d5fcd": "pre_stream",
+    "1796790646202:1435:9dcafced": "pre_stream",
+    "1796790653566:1436:11a27337": "pre_stream",
+    "1796790659028:1437:73e372b0": "pre_stream",
+    "1796796241843:1438:6ecc628c": "post_stream",
+    "1796796265421:1439:53d8c44d": "post_stream",
+    "1796796358360:1440:dacd064a": "post_stream",
+    "1796796368653:1441:d090c2a5": "post_stream"
+  },
+  "title": "【杂】我不猪猪",
+  "title_history": [
+    "【杂】我不猪猪"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796790667000,
+      "cst": "2026-12-09T12:31:07+08:00",
+      "title": "【杂】我不猪猪",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 8403,
+    "laplace_events": 1114,
+    "dm": 489,
+    "sticker": 538,
+    "sc": 5,
+    "guard": 0,
+    "gift": 82,
+    "parse_errors": 0,
+    "pre_stream": 4,
+    "post_stream": 4,
+    "offline_paid": 1
+  },
+  "identity_stats": {
+    "identified": 1114,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 82,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 538,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 489,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 5,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796790669115,
+      "disconnected_at_ms": 1796796221405,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 8403,
+  "committed_raw_bytes": 9432776,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 79981,
+        "sha256": "a92713cd88d0fa743abd8352cc488c84641ecf4434c65430e2b5425a9b0a83c6",
+        "lines": 1114
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 2265,
+        "sha256": "f6d9df09d145eb3dd39200956bb27b28176c20e11dbae9bd9f6a91aed79ed3c2",
+        "lines": 93
+      }
+    }
+  }
+}
