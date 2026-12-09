@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261209-2104_moefrog_1796821499",
+  "session_dir": "20261209-2104",
+  "year_month": "2026-12",
+  "recorder_id": "moefrog",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796821499,
+  "start_ms": 1796821499000,
+  "start_cst": "2026-12-09T21:04:59+08:00",
+  "end_ms": 1796831276822,
+  "end_cst": "2026-12-09T23:47:56+08:00",
+  "duration_seconds": 9777.8,
+  "last_event_ms": 1796831291291,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796831576822,
+  "sealed": true,
+  "sealed_at": "2026-12-09T15:57:56.990Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796821221611:814:f5bffc46",
+    "1796821235965:815:0a013468",
+    "1796821259433:816:7c7a8681",
+    "1796821272875:817:964fa37d",
+    "1796821313560:818:09aacf55",
+    "1796821369151:819:ae0801b7",
+    "1796821377178:820:607e8b8b",
+    "1796821383283:821:16447d42",
+    "1796821392220:822:0ccaf463",
+    "1796821449820:823:6ff7c2d8",
+    "1796821455564:824:5fd62e9a",
+    "1796821475836:825:875950fd",
+    "1796821480767:826:c1773b46",
+    "1796821490659:827:ede42f24"
+  ],
+  "claimed_offline_margins": {
+    "1796821221611:814:f5bffc46": "pre_stream",
+    "1796821235965:815:0a013468": "pre_stream",
+    "1796821259433:816:7c7a8681": "pre_stream",
+    "1796821272875:817:964fa37d": "pre_stream",
+    "1796821313560:818:09aacf55": "pre_stream",
+    "1796821369151:819:ae0801b7": "pre_stream",
+    "1796821377178:820:607e8b8b": "pre_stream",
+    "1796821383283:821:16447d42": "pre_stream",
+    "1796821392220:822:0ccaf463": "pre_stream",
+    "1796821449820:823:6ff7c2d8": "pre_stream",
+    "1796821455564:824:5fd62e9a": "pre_stream",
+    "1796821475836:825:875950fd": "pre_stream",
+    "1796821480767:826:c1773b46": "pre_stream",
+    "1796821490659:827:ede42f24": "pre_stream"
+  },
+  "title": "【歌】放生点歌板",
+  "title_history": [
+    "【歌】放生点歌板"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796821499000,
+      "cst": "2026-12-09T21:04:59+08:00",
+      "title": "【歌】放生点歌板",
+      "area": "虚拟Singer",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 9980,
+    "laplace_events": 2069,
+    "dm": 714,
+    "sticker": 1234,
+    "sc": 11,
+    "guard": 2,
+    "gift": 108,
+    "parse_errors": 0,
+    "pre_stream": 14,
+    "post_stream": 0,
+    "offline_paid": 0
+  },
+  "identity_stats": {
+    "identified": 2069,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "sticker": {
+        "identified": 1234,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 714,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 108,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 11,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 2,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796821500922,
+      "disconnected_at_ms": 1796831276822,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 9980,
+  "committed_raw_bytes": 13895032,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 140544,
+        "sha256": "1589bc1f39646ff63e650a660611bbcbb7e54f56ff36e0fabe8f281aa6ebeba2",
+        "lines": 2069
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 3753,
+        "sha256": "8636f82bf55861911b390ab65a5953b321a5d921446f99ba442bc3838bd3e473",
+        "lines": 164
+      }
+    }
+  }
+}
