@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261211-1204_node-01_1796961871",
+  "session_dir": "20261211-1204",
+  "year_month": "2026-12",
+  "recorder_id": "node-01",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796961871,
+  "start_ms": 1796961871000,
+  "start_cst": "2026-12-11T12:04:31+08:00",
+  "end_ms": 1796980569388,
+  "end_cst": "2026-12-11T17:16:09+08:00",
+  "duration_seconds": 18698.4,
+  "last_event_ms": 1796980592350,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796980869388,
+  "sealed": true,
+  "sealed_at": "2026-12-11T09:26:10.690Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796918745000:1679:ae677802",
+    "1796918745000:1680:c2f46db7",
+    "1796961067000:1852:62b41ef1",
+    "1796961621110:1855:18655920",
+    "1796961648684:1856:7420530f",
+    "1796961716975:1857:99d8df88",
+    "1796961737379:1858:5746160c",
+    "1796961809494:1859:c29883bc",
+    "1796961816992:1860:b16cc6fc",
+    "1796961851862:1861:e5d8cf4b",
+    "1796980638545:1862:a03eb6d6"
+  ],
+  "claimed_offline_margins": {
+    "1796918745000:1679:ae677802": "offline_paid",
+    "1796918745000:1680:c2f46db7": "offline_paid",
+    "1796961067000:1852:62b41ef1": "offline_paid",
+    "1796961621110:1855:18655920": "pre_stream",
+    "1796961648684:1856:7420530f": "pre_stream",
+    "1796961716975:1857:99d8df88": "pre_stream",
+    "1796961737379:1858:5746160c": "pre_stream",
+    "1796961809494:1859:c29883bc": "pre_stream",
+    "1796961816992:1860:b16cc6fc": "pre_stream",
+    "1796961851862:1861:e5d8cf4b": "pre_stream",
+    "1796980638545:1862:a03eb6d6": "post_stream"
+  },
+  "title": "【歌杂】一捧温和午后的水",
+  "title_history": [
+    "Live_1907445415",
+    "【歌杂】一捧温和午后的水"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796961871000,
+      "cst": "2026-12-11T12:04:31+08:00",
+      "title": "Live_1907445415",
+      "area": "",
+      "source": "session_start"
+    },
+    {
+      "ts_ms": 1796961873050,
+      "cst": "2026-12-11T12:04:33+08:00",
+      "title": "【歌杂】一捧温和午后的水",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 22897,
+    "laplace_events": 4765,
+    "dm": 2906,
+    "sticker": 1520,
+    "sc": 19,
+    "guard": 4,
+    "gift": 316,
+    "parse_errors": 0,
+    "pre_stream": 7,
+    "post_stream": 1,
+    "offline_paid": 3
+  },
+  "identity_stats": {
+    "identified": 4765,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "guard": {
+        "identified": 4,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 316,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 2906,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 1520,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 19,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796961872417,
+      "disconnected_at_ms": 1796980569388,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 22897,
+  "committed_raw_bytes": 30741107,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 342716,
+        "sha256": "7d41b9e3654c14262eea5604017d3cd462709bf4c50d2fc663f693a5fecc6124",
+        "lines": 4765
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 7058,
+        "sha256": "85a81f0216b8007cbeb4c51a13ba0988a5393d091cedcee8abf6d613d9e65009",
+        "lines": 313
+      }
+    }
+  }
+}
