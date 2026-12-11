@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261210-1602_moefrog_1796889733",
+  "session_dir": "20261210-1602",
+  "year_month": "2026-12",
+  "recorder_id": "moefrog",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796889733,
+  "start_ms": 1796889733000,
+  "start_cst": "2026-12-10T16:02:13+08:00",
+  "end_ms": 1796904816670,
+  "end_cst": "2026-12-10T20:13:36+08:00",
+  "duration_seconds": 15083.7,
+  "last_event_ms": 1796904821734,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796905116670,
+  "sealed": true,
+  "sealed_at": "2026-12-10T12:23:37.790Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796832249000:832:d8c62516",
+    "1796832249000:833:5a437105",
+    "1796832381000:841:df7f4d10",
+    "1796832381000:842:5f384647",
+    "1796889584391:1015:790a52e4",
+    "1796889705981:1016:4e0159f3",
+    "1796904825080:1017:e31b7c2a",
+    "1796904825990:1018:7d66020a",
+    "1796904836536:1019:6ce5d8a5"
+  ],
+  "claimed_offline_margins": {
+    "1796832249000:832:d8c62516": "offline_paid",
+    "1796832249000:833:5a437105": "offline_paid",
+    "1796832381000:841:df7f4d10": "offline_paid",
+    "1796832381000:842:5f384647": "offline_paid",
+    "1796889584391:1015:790a52e4": "pre_stream",
+    "1796889705981:1016:4e0159f3": "pre_stream",
+    "1796904825080:1017:e31b7c2a": "post_stream",
+    "1796904825990:1018:7d66020a": "post_stream",
+    "1796904836536:1019:6ce5d8a5": "post_stream"
+  },
+  "title": "【重大通知】鱿鱼正式变成冬日阴郁宅",
+  "title_history": [
+    "【重大通知】鱿鱼正式变成冬日阴郁宅"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796889733000,
+      "cst": "2026-12-10T16:02:13+08:00",
+      "title": "【重大通知】鱿鱼正式变成冬日阴郁宅",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 22364,
+    "laplace_events": 5171,
+    "dm": 3251,
+    "sticker": 1693,
+    "sc": 23,
+    "guard": 10,
+    "gift": 194,
+    "parse_errors": 0,
+    "pre_stream": 2,
+    "post_stream": 3,
+    "offline_paid": 4
+  },
+  "identity_stats": {
+    "identified": 5171,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "guard": {
+        "identified": 10,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 3251,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 1693,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 194,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 23,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796889734081,
+      "disconnected_at_ms": 1796904816670,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 22364,
+  "committed_raw_bytes": 30462985,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 376869,
+        "sha256": "8019eef3d45ed893bf0c181856b1f46b282fb91477b91fd67b7a23c08a4d7253",
+        "lines": 5171
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 5636,
+        "sha256": "cee30021926fa60d21253abc6a32180953f4beb16fa1150cc3d94d80e879c56b",
+        "lines": 252
+      }
+    }
+  }
+}
