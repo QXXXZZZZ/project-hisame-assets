@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261210-1602_tkd_1796889733",
+  "session_dir": "20261210-1602",
+  "year_month": "2026-12",
+  "recorder_id": "tkd",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1796889733,
+  "start_ms": 1796889733000,
+  "start_cst": "2026-12-10T16:02:13+08:00",
+  "end_ms": 1796904816810,
+  "end_cst": "2026-12-10T20:13:36+08:00",
+  "duration_seconds": 15083.8,
+  "last_event_ms": 1796904828429,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1796905116810,
+  "sealed": true,
+  "sealed_at": "2026-12-10T12:23:39.170Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1796832249000:1497:d713febb",
+    "1796832249000:1498:b9f9feaf",
+    "1796832381000:1506:e18867b8",
+    "1796832381000:1507:0a57597e",
+    "1796889584391:1680:a3e02416",
+    "1796889705981:1681:e7bfb62a",
+    "1796904836536:1682:4fe30904"
+  ],
+  "claimed_offline_margins": {
+    "1796832249000:1497:d713febb": "offline_paid",
+    "1796832249000:1498:b9f9feaf": "offline_paid",
+    "1796832381000:1506:e18867b8": "offline_paid",
+    "1796832381000:1507:0a57597e": "offline_paid",
+    "1796889584391:1680:a3e02416": "pre_stream",
+    "1796889705981:1681:e7bfb62a": "pre_stream",
+    "1796904836536:1682:4fe30904": "post_stream"
+  },
+  "title": "【重大通知】鱿鱼正式变成冬日阴郁宅",
+  "title_history": [
+    "【重大通知】鱿鱼正式变成冬日阴郁宅"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1796889733000,
+      "cst": "2026-12-10T16:02:13+08:00",
+      "title": "【重大通知】鱿鱼正式变成冬日阴郁宅",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 22375,
+    "laplace_events": 5171,
+    "dm": 3251,
+    "sticker": 1693,
+    "sc": 23,
+    "guard": 10,
+    "gift": 194,
+    "parse_errors": 0,
+    "pre_stream": 2,
+    "post_stream": 1,
+    "offline_paid": 4
+  },
+  "identity_stats": {
+    "identified": 5171,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "guard": {
+        "identified": 10,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 3251,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 1693,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 194,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 23,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1796889734209,
+      "disconnected_at_ms": 1796904816810,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 22375,
+  "committed_raw_bytes": 30477027,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 377224,
+        "sha256": "5b2f8c1fe9aeb27945e558c61f0506c76cf4dc50805f3d3a83574d66ba66026d",
+        "lines": 5171
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 5660,
+        "sha256": "07c9b50d1fb66f43b0c48b27aa2b09a79113b8f207bc1c5d3c7201ce1b6a0fa3",
+        "lines": 252
+      }
+    }
+  }
+}
