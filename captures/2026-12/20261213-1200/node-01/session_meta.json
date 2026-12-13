@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261213-1200_node-01_1797134453",
+  "session_dir": "20261213-1200",
+  "year_month": "2026-12",
+  "recorder_id": "node-01",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1797134453,
+  "start_ms": 1797134453000,
+  "start_cst": "2026-12-13T12:00:53+08:00",
+  "end_ms": 1797145576391,
+  "end_cst": "2026-12-13T15:06:16+08:00",
+  "duration_seconds": 11123.4,
+  "last_event_ms": 1797145606653,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1797145876391,
+  "sealed": true,
+  "sealed_at": "2026-12-13T07:16:17.155Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797091454000:2198:670a4297",
+    "1797091454000:2199:f40d24c9",
+    "1797091491000:2200:0960315f",
+    "1797091491000:2201:e84dff27",
+    "1797134445681:2370:d0b54d1d",
+    "1797145696320:2371:f7975e6d",
+    "1797145704315:2372:bdf2a0e0",
+    "1797145713341:2373:43b16179",
+    "1797145721322:2374:80f867e9",
+    "1797145729314:2375:8053e037",
+    "1797145738307:2376:ac42f023",
+    "1797145746288:2377:d048d0b1",
+    "1797145755302:2378:50b39d50",
+    "1797145763300:2379:44f3b911",
+    "1797145772340:2380:1a0239d6"
+  ],
+  "claimed_offline_margins": {
+    "1797091454000:2198:670a4297": "offline_paid",
+    "1797091454000:2199:f40d24c9": "offline_paid",
+    "1797091491000:2200:0960315f": "offline_paid",
+    "1797091491000:2201:e84dff27": "offline_paid",
+    "1797134445681:2370:d0b54d1d": "pre_stream",
+    "1797145696320:2371:f7975e6d": "post_stream",
+    "1797145704315:2372:bdf2a0e0": "post_stream",
+    "1797145713341:2373:43b16179": "post_stream",
+    "1797145721322:2374:80f867e9": "post_stream",
+    "1797145729314:2375:8053e037": "post_stream",
+    "1797145738307:2376:ac42f023": "post_stream",
+    "1797145746288:2377:d048d0b1": "post_stream",
+    "1797145755302:2378:50b39d50": "post_stream",
+    "1797145763300:2379:44f3b911": "post_stream",
+    "1797145772340:2380:1a0239d6": "post_stream"
+  },
+  "title": "【杂】有些人醒着但她已经睡了",
+  "title_history": [
+    "Live_1907445415",
+    "【杂】有些人醒着但她已经睡了"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1797134453000,
+      "cst": "2026-12-13T12:00:53+08:00",
+      "title": "Live_1907445415",
+      "area": "",
+      "source": "session_start"
+    },
+    {
+      "ts_ms": 1797134458798,
+      "cst": "2026-12-13T12:00:58+08:00",
+      "title": "【杂】有些人醒着但她已经睡了",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 15503,
+    "laplace_events": 2554,
+    "dm": 1497,
+    "sticker": 901,
+    "sc": 8,
+    "guard": 4,
+    "gift": 144,
+    "parse_errors": 0,
+    "pre_stream": 1,
+    "post_stream": 10,
+    "offline_paid": 4
+  },
+  "identity_stats": {
+    "identified": 2554,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "guard": {
+        "identified": 4,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1497,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 901,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 144,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 8,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1797134454006,
+      "disconnected_at_ms": 1797145576391,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 15503,
+  "committed_raw_bytes": 18981828,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 190661,
+        "sha256": "9bda2481372ac34084dde1fab1b2afe7c2ee7bf825e5ce391a6a57afc07835d1",
+        "lines": 2554
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 4401,
+        "sha256": "eacf533ada4b6422f2a7b1cb427a08a5923dc733f0b443dad92ba55e43d4b24f",
+        "lines": 187
+      }
+    }
+  }
+}
