@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261213-2101_tkd_1797166868",
+  "session_dir": "20261213-2101",
+  "year_month": "2026-12",
+  "recorder_id": "tkd",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1797166868,
+  "start_ms": 1797166868000,
+  "start_cst": "2026-12-13T21:01:08+08:00",
+  "end_ms": 1797174475050,
+  "end_cst": "2026-12-13T23:07:55+08:00",
+  "duration_seconds": 7607.1,
+  "last_event_ms": 1797174504281,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1797174775050,
+  "sealed": true,
+  "sealed_at": "2026-12-13T15:17:55.962Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797166706330:2428:d9718c62",
+    "1797166842928:2429:200fa3a2",
+    "1797174543129:2430:371519b6",
+    "1797174551398:2431:678d9dd4"
+  ],
+  "claimed_offline_margins": {
+    "1797166706330:2428:d9718c62": "pre_stream",
+    "1797166842928:2429:200fa3a2": "pre_stream",
+    "1797174543129:2430:371519b6": "post_stream",
+    "1797174551398:2431:678d9dd4": "post_stream"
+  },
+  "title": "【杂】下周。。下周规划",
+  "title_history": [
+    "【杂】下周。。下周规划"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1797166868000,
+      "cst": "2026-12-13T21:01:08+08:00",
+      "title": "【杂】下周。。下周规划",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 9479,
+    "laplace_events": 1964,
+    "dm": 1326,
+    "sticker": 583,
+    "sc": 4,
+    "guard": 4,
+    "gift": 47,
+    "parse_errors": 0,
+    "pre_stream": 2,
+    "post_stream": 2,
+    "offline_paid": 0
+  },
+  "identity_stats": {
+    "identified": 1964,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "sticker": {
+        "identified": 583,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1326,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 47,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 4,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 4,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1797166869530,
+      "disconnected_at_ms": 1797174475050,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 9479,
+  "committed_raw_bytes": 13102215,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 144228,
+        "sha256": "9341898c78ed0ee168cc065c2777e20932e3718dbf51f640bdf87a176ff61166",
+        "lines": 1964
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 3018,
+        "sha256": "f4de11bff700f32a6304523631d72c0ce631497d320f0d016a148f6119089723",
+        "lines": 128
+      }
+    }
+  }
+}
