@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261212-1403_tkd_1797055432",
+  "session_dir": "20261212-1403",
+  "year_month": "2026-12",
+  "recorder_id": "tkd",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1797055432,
+  "start_ms": 1797055432000,
+  "start_cst": "2026-12-12T14:03:52+08:00",
+  "end_ms": 1797075369028,
+  "end_cst": "2026-12-12T19:36:09+08:00",
+  "duration_seconds": 19937,
+  "last_event_ms": 1797075381976,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1797075669028,
+  "sealed": true,
+  "sealed_at": "2026-12-12T11:46:09.633Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797005177000:1923:e5386b40",
+    "1797005177000:1924:07907262",
+    "1797005205000:1925:02c81a43",
+    "1797005205000:1926:f09bacc4",
+    "1797005308000:1938:ee3d531e",
+    "1797005308000:1939:05a575fb",
+    "1797005827000:2007:40448443",
+    "1797005876000:2018:0fc6caa9",
+    "1797055226927:2154:fad59374",
+    "1797055261231:2155:b78749a3",
+    "1797055270150:2156:65dbd219",
+    "1797055289107:2157:6cf97e6c",
+    "1797055356759:2158:9c2d2364",
+    "1797055362851:2159:b2a2b8bb",
+    "1797055371248:2160:1f9e557a",
+    "1797055416362:2161:e7912f04",
+    "1797055420572:2162:acce6450",
+    "1797055422626:2163:1ea93d9d"
+  ],
+  "claimed_offline_margins": {
+    "1797005177000:1923:e5386b40": "offline_paid",
+    "1797005177000:1924:07907262": "offline_paid",
+    "1797005205000:1925:02c81a43": "offline_paid",
+    "1797005205000:1926:f09bacc4": "offline_paid",
+    "1797005308000:1938:ee3d531e": "offline_paid",
+    "1797005308000:1939:05a575fb": "offline_paid",
+    "1797005827000:2007:40448443": "offline_paid",
+    "1797005876000:2018:0fc6caa9": "offline_paid",
+    "1797055226927:2154:fad59374": "pre_stream",
+    "1797055261231:2155:b78749a3": "pre_stream",
+    "1797055270150:2156:65dbd219": "pre_stream",
+    "1797055289107:2157:6cf97e6c": "pre_stream",
+    "1797055356759:2158:9c2d2364": "pre_stream",
+    "1797055362851:2159:b2a2b8bb": "pre_stream",
+    "1797055371248:2160:1f9e557a": "pre_stream",
+    "1797055416362:2161:e7912f04": "pre_stream",
+    "1797055420572:2162:acce6450": "pre_stream",
+    "1797055422626:2163:1ea93d9d": "pre_stream"
+  },
+  "title": "【丝之歌】dbq我周末来娘打游戏",
+  "title_history": [
+    "【丝之歌】dbq我周末来娘打游戏"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1797055432000,
+      "cst": "2026-12-12T14:03:52+08:00",
+      "title": "【丝之歌】dbq我周末来娘打游戏",
+      "area": "虚拟Gamer",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 18714,
+    "laplace_events": 2387,
+    "dm": 1359,
+    "sticker": 886,
+    "sc": 9,
+    "guard": 8,
+    "gift": 125,
+    "parse_errors": 0,
+    "pre_stream": 10,
+    "post_stream": 0,
+    "offline_paid": 8
+  },
+  "identity_stats": {
+    "identified": 2387,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "guard": {
+        "identified": 8,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 125,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 886,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1359,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 9,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1797055433515,
+      "disconnected_at_ms": 1797075369028,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 18714,
+  "committed_raw_bytes": 22622327,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 171167,
+        "sha256": "43c0a383d02b08a24f818d54234952239c424714414de94f53721643fd56388a",
+        "lines": 2387
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 7253,
+        "sha256": "59735a706445dbb722a94e333ea8f7d32016591bbaf16a9502f96f9a29be475b",
+        "lines": 334
+      }
+    }
+  }
+}
