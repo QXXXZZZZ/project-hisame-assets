@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261213-1200_moefrog_1797134453",
+  "session_dir": "20261213-1200",
+  "year_month": "2026-12",
+  "recorder_id": "moefrog",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1797134453,
+  "start_ms": 1797134453000,
+  "start_cst": "2026-12-13T12:00:53+08:00",
+  "end_ms": 1797145576303,
+  "end_cst": "2026-12-13T15:06:16+08:00",
+  "duration_seconds": 11123.3,
+  "last_event_ms": 1797145576303,
+  "end_time_quality": "exact_preparing",
+  "post_end_ms": 1797145876303,
+  "sealed": true,
+  "sealed_at": "2026-12-13T07:16:17.285Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797075377000:1502:221d3727",
+    "1797075377000:1503:1e32ad8c",
+    "1797075377000:1504:9c8a7b9e",
+    "1797091454000:1555:69481ee5",
+    "1797091454000:1556:839b5052",
+    "1797091491000:1557:7391ce11",
+    "1797091491000:1558:8fbaf922",
+    "1797134445681:1727:3ef0f7ed",
+    "1797145579727:1728:2ab88ee1",
+    "1797145604622:1729:7996b64a",
+    "1797145696320:1730:76d58c56",
+    "1797145704315:1731:ff68e8c1",
+    "1797145713341:1732:6630f387",
+    "1797145721322:1733:cd830446",
+    "1797145729314:1734:1ce0fd3c",
+    "1797145738307:1735:93c3daf6",
+    "1797145746288:1736:384cc3b4",
+    "1797145755302:1737:922fdf8f",
+    "1797145763300:1738:0199c16b",
+    "1797145772340:1739:a7f8f0f5"
+  ],
+  "claimed_offline_margins": {
+    "1797075377000:1502:221d3727": "offline_paid",
+    "1797075377000:1503:1e32ad8c": "offline_paid",
+    "1797075377000:1504:9c8a7b9e": "offline_paid",
+    "1797091454000:1555:69481ee5": "offline_paid",
+    "1797091454000:1556:839b5052": "offline_paid",
+    "1797091491000:1557:7391ce11": "offline_paid",
+    "1797091491000:1558:8fbaf922": "offline_paid",
+    "1797134445681:1727:3ef0f7ed": "pre_stream",
+    "1797145579727:1728:2ab88ee1": "post_stream",
+    "1797145604622:1729:7996b64a": "post_stream",
+    "1797145696320:1730:76d58c56": "post_stream",
+    "1797145704315:1731:ff68e8c1": "post_stream",
+    "1797145713341:1732:6630f387": "post_stream",
+    "1797145721322:1733:cd830446": "post_stream",
+    "1797145729314:1734:1ce0fd3c": "post_stream",
+    "1797145738307:1735:93c3daf6": "post_stream",
+    "1797145746288:1736:384cc3b4": "post_stream",
+    "1797145755302:1737:922fdf8f": "post_stream",
+    "1797145763300:1738:0199c16b": "post_stream",
+    "1797145772340:1739:a7f8f0f5": "post_stream"
+  },
+  "title": "【杂】有些人醒着但她已经睡了",
+  "title_history": [
+    "【杂】有些人醒着但她已经睡了"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1797134453000,
+      "cst": "2026-12-13T12:00:53+08:00",
+      "title": "【杂】有些人醒着但她已经睡了",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 15478,
+    "laplace_events": 2557,
+    "dm": 1497,
+    "sticker": 901,
+    "sc": 8,
+    "guard": 4,
+    "gift": 147,
+    "parse_errors": 0,
+    "pre_stream": 1,
+    "post_stream": 12,
+    "offline_paid": 7
+  },
+  "identity_stats": {
+    "identified": 2557,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 147,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 4,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1497,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 901,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 8,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1797134453922,
+      "disconnected_at_ms": 1797145576303,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 15478,
+  "committed_raw_bytes": 18962302,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 191068,
+        "sha256": "82446799110cba9eb4cfb5a9deb2397171dd6c41269b6c7c3cc494082825a43f",
+        "lines": 2557
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 4386,
+        "sha256": "a33072c755d06e740c02880587f2a39f7a60ad4fc8dfe162bb5d84671516b46c",
+        "lines": 187
+      }
+    }
+  }
+}
