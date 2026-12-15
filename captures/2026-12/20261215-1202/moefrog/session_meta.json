@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261215-1202_moefrog_1797307339",
+  "session_dir": "20261215-1202",
+  "year_month": "2026-12",
+  "recorder_id": "moefrog",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1797307339,
+  "start_ms": 1797307339000,
+  "start_cst": "2026-12-15T12:02:19+08:00",
+  "end_ms": 1797319897265,
+  "end_cst": "2026-12-15T15:31:37+08:00",
+  "duration_seconds": 12558.3,
+  "last_event_ms": 1797319897265,
+  "end_time_quality": "exact_preparing",
+  "post_end_ms": 1797320197265,
+  "sealed": true,
+  "sealed_at": "2026-12-15T07:41:38.138Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797301674000:2125:e7159a33",
+    "1797307236775:2150:e4defee5",
+    "1797307286295:2151:07779be3",
+    "1797307327115:2152:19f3454c",
+    "1797319897609:2153:4de60699",
+    "1797319901243:2154:cc6c7e6c"
+  ],
+  "claimed_offline_margins": {
+    "1797301674000:2125:e7159a33": "offline_paid",
+    "1797307236775:2150:e4defee5": "pre_stream",
+    "1797307286295:2151:07779be3": "pre_stream",
+    "1797307327115:2152:19f3454c": "pre_stream",
+    "1797319897609:2153:4de60699": "post_stream",
+    "1797319901243:2154:cc6c7e6c": "post_stream"
+  },
+  "title": "【杂】我困困",
+  "title_history": [
+    "【杂】我困困"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1797307339000,
+      "cst": "2026-12-15T12:02:19+08:00",
+      "title": "【杂】我困困",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 14441,
+    "laplace_events": 2288,
+    "dm": 1325,
+    "sticker": 837,
+    "sc": 4,
+    "guard": 2,
+    "gift": 120,
+    "parse_errors": 0,
+    "pre_stream": 3,
+    "post_stream": 2,
+    "offline_paid": 1
+  },
+  "identity_stats": {
+    "identified": 2288,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 120,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 837,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1325,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 2,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 4,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1797307340305,
+      "disconnected_at_ms": 1797319897265,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 14441,
+  "committed_raw_bytes": 17855751,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 164497,
+        "sha256": "208d7665b02af5a48d4085c952f55a20cf48d451e63dfb9123524c09fb40a987",
+        "lines": 2288
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 4824,
+        "sha256": "e74310ace295f91f7b68869f2436983f0a9bf3857f4ad8a2a1cab78a263f89f1",
+        "lines": 210
+      }
+    }
+  }
+}
