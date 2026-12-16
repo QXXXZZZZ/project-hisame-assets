@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261216-1202_tkd_1797393760",
+  "session_dir": "20261216-1202",
+  "year_month": "2026-12",
+  "recorder_id": "tkd",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1797393760,
+  "start_ms": 1797393760000,
+  "start_cst": "2026-12-16T12:02:40+08:00",
+  "end_ms": 1797398213664,
+  "end_cst": "2026-12-16T13:16:53+08:00",
+  "duration_seconds": 4453.7,
+  "last_event_ms": 1797398213664,
+  "end_time_quality": "exact_preparing",
+  "post_end_ms": 1797398513664,
+  "sealed": true,
+  "sealed_at": "2026-12-16T05:26:54.502Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797354485000:2895:99252b73",
+    "1797370260000:3006:3176d987",
+    "1797393263189:3058:c600995e",
+    "1797393270188:3059:3be47db1",
+    "1797393278059:3060:b886e532",
+    "1797393285428:3061:412b429b",
+    "1797393293345:3062:871ada54",
+    "1797393301300:3063:b76ec3a7",
+    "1797393307996:3064:81584361",
+    "1797393316000:3065:7c289f35",
+    "1797393319846:3066:a22cca8c",
+    "1797393322967:3067:fbdbdbd4",
+    "1797393330313:3068:bbb8c6f6",
+    "1797393677310:3069:bcf744c9",
+    "1797398244401:3070:8fa17f1a",
+    "1797398464267:3072:589d4746"
+  ],
+  "claimed_offline_margins": {
+    "1797354485000:2895:99252b73": "offline_paid",
+    "1797370260000:3006:3176d987": "offline_paid",
+    "1797393263189:3058:c600995e": "pre_stream",
+    "1797393270188:3059:3be47db1": "pre_stream",
+    "1797393278059:3060:b886e532": "pre_stream",
+    "1797393285428:3061:412b429b": "pre_stream",
+    "1797393293345:3062:871ada54": "pre_stream",
+    "1797393301300:3063:b76ec3a7": "pre_stream",
+    "1797393307996:3064:81584361": "pre_stream",
+    "1797393316000:3065:7c289f35": "pre_stream",
+    "1797393319846:3066:a22cca8c": "pre_stream",
+    "1797393322967:3067:fbdbdbd4": "pre_stream",
+    "1797393330313:3068:bbb8c6f6": "pre_stream",
+    "1797393677310:3069:bcf744c9": "pre_stream",
+    "1797398244401:3070:8fa17f1a": "post_stream",
+    "1797398464267:3072:589d4746": "post_stream"
+  },
+  "title": "【杂】楼上噪音小煮已下放",
+  "title_history": [
+    "【煮面】小煮外面下雪了",
+    "【杂】楼上噪音小煮已下放"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1797393760000,
+      "cst": "2026-12-16T12:02:40+08:00",
+      "title": "【煮面】小煮外面下雪了",
+      "area": "虚拟日常",
+      "source": "room_info"
+    },
+    {
+      "ts_ms": 1797395840999,
+      "cst": "2026-12-16T12:37:20+08:00",
+      "title": "【杂】楼上噪音小煮已下放",
+      "area": "虚拟日常",
+      "source": "room_change"
+    }
+  ],
+  "counts": {
+    "raw_events": 7304,
+    "laplace_events": 1257,
+    "dm": 553,
+    "sticker": 621,
+    "sc": 4,
+    "guard": 0,
+    "gift": 79,
+    "parse_errors": 0,
+    "pre_stream": 12,
+    "post_stream": 2,
+    "offline_paid": 2
+  },
+  "identity_stats": {
+    "identified": 1257,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 79,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 553,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 621,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 4,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1797393762379,
+      "disconnected_at_ms": 1797398213664,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 7304,
+  "committed_raw_bytes": 9006085,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 90927,
+        "sha256": "48f4984637a1a37b9e9344ebaecb06f151872180b313b994fef141344dd9d22c",
+        "lines": 1257
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 1886,
+        "sha256": "8c6ffa3e929d3ebf27f3e0c4f1e9a705422c4b08ceef5caa38caba661440f4e4",
+        "lines": 75
+      }
+    }
+  }
+}
