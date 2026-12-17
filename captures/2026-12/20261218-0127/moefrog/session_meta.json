@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261218-0127_moefrog_1797528470",
+  "session_dir": "20261218-0127",
+  "year_month": "2026-12",
+  "recorder_id": "moefrog",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1797528470,
+  "start_ms": 1797528470000,
+  "start_cst": "2026-12-18T01:27:50+08:00",
+  "end_ms": 1797531066733,
+  "end_cst": "2026-12-18T02:11:06+08:00",
+  "duration_seconds": 2596.7,
+  "last_event_ms": 1797531066733,
+  "end_time_quality": "exact_preparing",
+  "post_end_ms": 1797531366733,
+  "sealed": true,
+  "sealed_at": "2026-12-17T18:21:07.149Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797436538000:2575:959e4408",
+    "1797436538000:2576:efcc8c5e",
+    "1797436938000:2577:d0cab11c",
+    "1797436938000:2578:3742637e",
+    "1797436984000:2579:3b11e36c",
+    "1797436984000:2580:c24147b7",
+    "1797437277000:2598:c0cbc7f1",
+    "1797437277000:2599:90b56a2b",
+    "1797505737000:2816:e04ed8bf",
+    "1797506741000:2834:e737fa42",
+    "1797511083000:2845:61e017ae",
+    "1797523422000:2877:70d8b12b",
+    "1797531066073:2972:a180dda0",
+    "1797531067248:2973:8ddcc067",
+    "1797531067290:2974:8a28a078",
+    "1797531069025:2975:8cc6bbee",
+    "1797531073738:2976:c1775140",
+    "1797531074055:2977:bb3e47a7",
+    "1797531076190:2978:0365e59b",
+    "1797531081898:2979:65114b4e",
+    "1797531131597:2980:da03534a",
+    "1797531140339:2981:8293e751"
+  ],
+  "claimed_offline_margins": {
+    "1797436538000:2575:959e4408": "offline_paid",
+    "1797436538000:2576:efcc8c5e": "offline_paid",
+    "1797436938000:2577:d0cab11c": "offline_paid",
+    "1797436938000:2578:3742637e": "offline_paid",
+    "1797436984000:2579:3b11e36c": "offline_paid",
+    "1797436984000:2580:c24147b7": "offline_paid",
+    "1797437277000:2598:c0cbc7f1": "offline_paid",
+    "1797437277000:2599:90b56a2b": "offline_paid",
+    "1797505737000:2816:e04ed8bf": "offline_paid",
+    "1797506741000:2834:e737fa42": "offline_paid",
+    "1797511083000:2845:61e017ae": "offline_paid",
+    "1797523422000:2877:70d8b12b": "offline_paid",
+    "1797531066073:2972:a180dda0": null,
+    "1797531067248:2973:8ddcc067": "post_stream",
+    "1797531067290:2974:8a28a078": "post_stream",
+    "1797531069025:2975:8cc6bbee": "post_stream",
+    "1797531073738:2976:c1775140": "post_stream",
+    "1797531074055:2977:bb3e47a7": "post_stream",
+    "1797531076190:2978:0365e59b": "post_stream",
+    "1797531081898:2979:65114b4e": "post_stream",
+    "1797531131597:2980:da03534a": "post_stream",
+    "1797531140339:2981:8293e751": "post_stream"
+  },
+  "title": "饶舌歌",
+  "title_history": [
+    "饶舌歌"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1797528470000,
+      "cst": "2026-12-18T01:27:50+08:00",
+      "title": "饶舌歌",
+      "area": "虚拟Singer",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 4664,
+    "laplace_events": 1234,
+    "dm": 224,
+    "sticker": 930,
+    "sc": 14,
+    "guard": 8,
+    "gift": 58,
+    "parse_errors": 0,
+    "pre_stream": 0,
+    "post_stream": 9,
+    "offline_paid": 12
+  },
+  "identity_stats": {
+    "identified": 1234,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "guard": {
+        "identified": 8,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 58,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 224,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 930,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 14,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1797528472095,
+      "disconnected_at_ms": 1797531066733,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 4664,
+  "committed_raw_bytes": 6668771,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 78793,
+        "sha256": "c934c98912e27d96d0b15f422c3eed97ca768e906f71f3a0430306b7a003b0d7",
+        "lines": 1234
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 1172,
+        "sha256": "cd8cdfaba83fdd050e3acf4b4a1fd9465c7c42698e631af63b3a6efc17d678e1",
+        "lines": 45
+      }
+    }
+  }
+}
