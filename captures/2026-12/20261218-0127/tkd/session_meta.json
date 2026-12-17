@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261218-0127_tkd_1797528470",
+  "session_dir": "20261218-0127",
+  "year_month": "2026-12",
+  "recorder_id": "tkd",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1797528470,
+  "start_ms": 1797528470000,
+  "start_cst": "2026-12-18T01:27:50+08:00",
+  "end_ms": 1797531066846,
+  "end_cst": "2026-12-18T02:11:06+08:00",
+  "duration_seconds": 2596.8,
+  "last_event_ms": 1797531066846,
+  "end_time_quality": "exact_preparing",
+  "post_end_ms": 1797531366846,
+  "sealed": true,
+  "sealed_at": "2026-12-17T18:21:07.505Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797398297000:3071:247ca3ce",
+    "1797505737000:3214:8144c8f4",
+    "1797506741000:3232:61f997ba",
+    "1797511083000:3243:4181f07b",
+    "1797523422000:3275:f959f990",
+    "1797531066073:3370:6d3c75ec",
+    "1797531067248:3371:6393096c",
+    "1797531067290:3372:c9c50dc5",
+    "1797531069025:3373:17b4fc91",
+    "1797531073738:3374:2832ef5b",
+    "1797531074055:3375:6569f786",
+    "1797531076190:3376:f2c94f93",
+    "1797531081898:3377:71de1f5f",
+    "1797531131597:3378:e0dfcaf6",
+    "1797531140339:3379:d69f9373"
+  ],
+  "claimed_offline_margins": {
+    "1797398297000:3071:247ca3ce": "offline_paid",
+    "1797505737000:3214:8144c8f4": "offline_paid",
+    "1797506741000:3232:61f997ba": "offline_paid",
+    "1797511083000:3243:4181f07b": "offline_paid",
+    "1797523422000:3275:f959f990": "offline_paid",
+    "1797531066073:3370:6d3c75ec": null,
+    "1797531067248:3371:6393096c": "post_stream",
+    "1797531067290:3372:c9c50dc5": "post_stream",
+    "1797531069025:3373:17b4fc91": "post_stream",
+    "1797531073738:3374:2832ef5b": "post_stream",
+    "1797531074055:3375:6569f786": "post_stream",
+    "1797531076190:3376:f2c94f93": "post_stream",
+    "1797531081898:3377:71de1f5f": "post_stream",
+    "1797531131597:3378:e0dfcaf6": "post_stream",
+    "1797531140339:3379:d69f9373": "post_stream"
+  },
+  "title": "饶舌歌",
+  "title_history": [
+    "饶舌歌"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1797528470000,
+      "cst": "2026-12-18T01:27:50+08:00",
+      "title": "饶舌歌",
+      "area": "虚拟Singer",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 4658,
+    "laplace_events": 1227,
+    "dm": 224,
+    "sticker": 930,
+    "sc": 14,
+    "guard": 0,
+    "gift": 59,
+    "parse_errors": 0,
+    "pre_stream": 0,
+    "post_stream": 9,
+    "offline_paid": 5
+  },
+  "identity_stats": {
+    "identified": 1227,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 59,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 224,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 930,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 14,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1797528472233,
+      "disconnected_at_ms": 1797531066846,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 4658,
+  "committed_raw_bytes": 6663339,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 78416,
+        "sha256": "525921ebb9c511cdf830d7f6d66008cde38a523d6ff6e9b632c68d9d014e742a",
+        "lines": 1227
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 1166,
+        "sha256": "7d3c52dff6394a81f6f7e3044ffa7fe1a802290c5b4bade10a3790478eeb9de0",
+        "lines": 45
+      }
+    }
+  }
+}
