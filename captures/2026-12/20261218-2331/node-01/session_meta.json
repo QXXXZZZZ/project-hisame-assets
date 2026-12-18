@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261218-2331_node-01_1797607869",
+  "session_dir": "20261218-2331",
+  "year_month": "2026-12",
+  "recorder_id": "node-01",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1797607869,
+  "start_ms": 1797607869000,
+  "start_cst": "2026-12-18T23:31:09+08:00",
+  "end_ms": 1797613115544,
+  "end_cst": "2026-12-19T00:58:35+08:00",
+  "duration_seconds": 5246.5,
+  "last_event_ms": 1797613102387,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1797613415544,
+  "sealed": true,
+  "sealed_at": "2026-12-18T17:08:35.586Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797583468000:3642:5e648a7b",
+    "1797605909000:3694:d3d5b25d"
+  ],
+  "claimed_offline_margins": {
+    "1797583468000:3642:5e648a7b": "offline_paid",
+    "1797605909000:3694:d3d5b25d": "offline_paid"
+  },
+  "title": "写点俗的",
+  "title_history": [
+    "Live_1907445415",
+    "写点俗的"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1797607869000,
+      "cst": "2026-12-18T23:31:09+08:00",
+      "title": "Live_1907445415",
+      "area": "",
+      "source": "session_start"
+    },
+    {
+      "ts_ms": 1797607895088,
+      "cst": "2026-12-18T23:31:35+08:00",
+      "title": "写点俗的",
+      "area": "聊天电台",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 608,
+    "laplace_events": 86,
+    "dm": 35,
+    "sticker": 45,
+    "sc": 1,
+    "guard": 0,
+    "gift": 5,
+    "parse_errors": 0,
+    "pre_stream": 0,
+    "post_stream": 0,
+    "offline_paid": 2
+  },
+  "identity_stats": {
+    "identified": 86,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 5,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 35,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 45,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 1,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1797607870957,
+      "disconnected_at_ms": 1797607916134,
+      "reason": "ws_closed"
+    },
+    {
+      "connected_at_ms": 1797607938833,
+      "disconnected_at_ms": 1797610458552,
+      "reason": "ws_closed"
+    },
+    {
+      "connected_at_ms": 1797610469780,
+      "disconnected_at_ms": 1797611424702,
+      "reason": "ws_closed"
+    },
+    {
+      "connected_at_ms": 1797611428644,
+      "disconnected_at_ms": 1797612762902,
+      "reason": "ws_closed"
+    },
+    {
+      "connected_at_ms": 1797612769512,
+      "disconnected_at_ms": 1797613115544,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [
+    {
+      "start_ms": 1797607916134,
+      "end_ms": 1797607938833,
+      "duration_sec": 22.7,
+      "reason": "ws_closed"
+    },
+    {
+      "start_ms": 1797610458552,
+      "end_ms": 1797610469780,
+      "duration_sec": 11.2,
+      "reason": "ws_closed"
+    },
+    {
+      "start_ms": 1797611424702,
+      "end_ms": 1797611428644,
+      "duration_sec": 3.9,
+      "reason": "ws_closed"
+    },
+    {
+      "start_ms": 1797612762902,
+      "end_ms": 1797612769512,
+      "duration_sec": 6.6,
+      "reason": "ws_closed"
+    }
+  ],
+  "committed_raw_seq": 608,
+  "committed_raw_bytes": 585038,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 7717,
+        "sha256": "8f8a57f5d87719462d0654943011ce05fb331e6a4d22301445adf5722b7f8e78",
+        "lines": 86
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 1496,
+        "sha256": "b01ba8bd6d97801f5fbf962a9e3bd3975cd77d9d74a04f0ee3922732fd9fd532",
+        "lines": 88
+      }
+    }
+  }
+}
