@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261220-0115_node-01_1797700545",
+  "session_dir": "20261220-0115",
+  "year_month": "2026-12",
+  "recorder_id": "node-01",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1797700545,
+  "start_ms": 1797700545000,
+  "start_cst": "2026-12-20T01:15:45+08:00",
+  "end_ms": 1797711582183,
+  "end_cst": "2026-12-20T04:19:42+08:00",
+  "duration_seconds": 11037.2,
+  "last_event_ms": 1797711557871,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1797711882183,
+  "sealed": true,
+  "sealed_at": "2026-12-19T20:29:42.247Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797711687682:3711:4d1918c9"
+  ],
+  "claimed_offline_margins": {
+    "1797711687682:3711:4d1918c9": "post_stream"
+  },
+  "title": "练歌房",
+  "title_history": [
+    "练歌房"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1797700545000,
+      "cst": "2026-12-20T01:15:45+08:00",
+      "title": "练歌房",
+      "area": "虚拟Singer",
+      "source": "session_start"
+    }
+  ],
+  "counts": {
+    "raw_events": 898,
+    "laplace_events": 85,
+    "dm": 44,
+    "sticker": 31,
+    "sc": 1,
+    "guard": 0,
+    "gift": 9,
+    "parse_errors": 0,
+    "pre_stream": 0,
+    "post_stream": 1,
+    "offline_paid": 0
+  },
+  "identity_stats": {
+    "identified": 85,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "sticker": {
+        "identified": 31,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 9,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 44,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 1,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1797700556525,
+      "disconnected_at_ms": 1797711582183,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 898,
+  "committed_raw_bytes": 667819,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 7893,
+        "sha256": "3c829266942a86ae14dd351f2bb9128b67a85e6de1e65ffc4874f29fcd0519a6",
+        "lines": 85
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 2643,
+        "sha256": "7a8ba272412f4e53567d29d20db3fc0cabb66c19f40cbf4ed182b8ef0d07fe51",
+        "lines": 185
+      }
+    }
+  }
+}
