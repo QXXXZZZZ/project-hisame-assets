@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261220-1555_moefrog_1797753317",
+  "session_dir": "20261220-1555",
+  "year_month": "2026-12",
+  "recorder_id": "moefrog",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1797753317,
+  "start_ms": 1797753317000,
+  "start_cst": "2026-12-20T15:55:17+08:00",
+  "end_ms": 1797769948432,
+  "end_cst": "2026-12-20T20:32:28+08:00",
+  "duration_seconds": 16631.4,
+  "last_event_ms": 1797769948432,
+  "end_time_quality": "exact_preparing",
+  "post_end_ms": 1797770248432,
+  "sealed": true,
+  "sealed_at": "2026-12-20T12:42:29.344Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797726486000:3559:9099a280",
+    "1797769948503:3622:042c9739",
+    "1797769954432:3623:33049498"
+  ],
+  "claimed_offline_margins": {
+    "1797726486000:3559:9099a280": "offline_paid",
+    "1797769948503:3622:042c9739": "post_stream",
+    "1797769954432:3623:33049498": "post_stream"
+  },
+  "title": "练歌房",
+  "title_history": [
+    "练歌房"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1797753317000,
+      "cst": "2026-12-20T15:55:17+08:00",
+      "title": "练歌房",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 16447,
+    "laplace_events": 2868,
+    "dm": 1818,
+    "sticker": 964,
+    "sc": 11,
+    "guard": 0,
+    "gift": 75,
+    "parse_errors": 0,
+    "pre_stream": 0,
+    "post_stream": 2,
+    "offline_paid": 1
+  },
+  "identity_stats": {
+    "identified": 2868,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 75,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 964,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1818,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 11,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1797753318901,
+      "disconnected_at_ms": 1797769948432,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 16447,
+  "committed_raw_bytes": 21575637,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 196980,
+        "sha256": "73badc809ab2e26429b0a87894b8db61461c61fff85d9ffb953f88500c05d25e",
+        "lines": 2868
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 6264,
+        "sha256": "f34bc8412d9045e31ca112fe30669c0955a2741ceb6d2b1e2b98ee6de0684944",
+        "lines": 278
+      }
+    }
+  }
+}
