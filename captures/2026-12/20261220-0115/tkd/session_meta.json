@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261220-0115_tkd_1797700545",
+  "session_dir": "20261220-0115",
+  "year_month": "2026-12",
+  "recorder_id": "tkd",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1797700545,
+  "start_ms": 1797700545000,
+  "start_cst": "2026-12-20T01:15:45+08:00",
+  "end_ms": 1797711562590,
+  "end_cst": "2026-12-20T04:19:22+08:00",
+  "duration_seconds": 11017.6,
+  "last_event_ms": 1797711562590,
+  "end_time_quality": "exact_preparing",
+  "post_end_ms": 1797711862590,
+  "sealed": true,
+  "sealed_at": "2026-12-19T20:29:24.271Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797660444000:3698:7d74d491",
+    "1797697925000:3859:89207dc6",
+    "1797700332935:3900:457b4489",
+    "1797700417137:3901:7e4f772b",
+    "1797700471909:3902:82a098c7",
+    "1797700480672:3903:08b6bf47",
+    "1797711569900:3904:a8ac96f8",
+    "1797711570696:3905:8a89a5d0",
+    "1797711579186:3906:c5ab1e04",
+    "1797711608649:3907:48722037",
+    "1797711622801:3908:ef3983bc",
+    "1797711638972:3909:6bdf780e",
+    "1797711652150:3910:b5c2f755",
+    "1797711664328:3911:b8ad2869",
+    "1797711678513:3912:c856041a",
+    "1797711687682:3913:c25215f5",
+    "1797711697824:3914:72ce92fb",
+    "1797711705990:3915:ba54bf43",
+    "1797711717164:3916:7c399b00"
+  ],
+  "claimed_offline_margins": {
+    "1797660444000:3698:7d74d491": "offline_paid",
+    "1797697925000:3859:89207dc6": "offline_paid",
+    "1797700332935:3900:457b4489": "pre_stream",
+    "1797700417137:3901:7e4f772b": "pre_stream",
+    "1797700471909:3902:82a098c7": "pre_stream",
+    "1797700480672:3903:08b6bf47": "pre_stream",
+    "1797711569900:3904:a8ac96f8": "post_stream",
+    "1797711570696:3905:8a89a5d0": "post_stream",
+    "1797711579186:3906:c5ab1e04": "post_stream",
+    "1797711608649:3907:48722037": "post_stream",
+    "1797711622801:3908:ef3983bc": "post_stream",
+    "1797711638972:3909:6bdf780e": "post_stream",
+    "1797711652150:3910:b5c2f755": "post_stream",
+    "1797711664328:3911:b8ad2869": "post_stream",
+    "1797711678513:3912:c856041a": "post_stream",
+    "1797711687682:3913:c25215f5": "post_stream",
+    "1797711697824:3914:72ce92fb": "post_stream",
+    "1797711705990:3915:ba54bf43": "post_stream",
+    "1797711717164:3916:7c399b00": "post_stream"
+  },
+  "title": "练歌房",
+  "title_history": [
+    "练歌房"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1797700545000,
+      "cst": "2026-12-20T01:15:45+08:00",
+      "title": "练歌房",
+      "area": "虚拟Singer",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 11993,
+    "laplace_events": 1961,
+    "dm": 1023,
+    "sticker": 815,
+    "sc": 4,
+    "guard": 6,
+    "gift": 113,
+    "parse_errors": 0,
+    "pre_stream": 4,
+    "post_stream": 13,
+    "offline_paid": 2
+  },
+  "identity_stats": {
+    "identified": 1961,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 113,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1023,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 815,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 4,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 6,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1797700546055,
+      "disconnected_at_ms": 1797711562590,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 11993,
+  "committed_raw_bytes": 14893700,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 139237,
+        "sha256": "c7510e962ba7a44aa7a107a11dbfd1e242633f33b9f50e86df0836cfd9986508",
+        "lines": 1961
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 4259,
+        "sha256": "5925edd84f51c554961d217601c18fea9ae286dab915e4729c05bf5d45ceaf08",
+        "lines": 185
+      }
+    }
+  }
+}
