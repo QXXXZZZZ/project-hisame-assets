@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261221-2313_node-01_1797865994",
+  "session_dir": "20261221-2313",
+  "year_month": "2026-12",
+  "recorder_id": "node-01",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1797865994,
+  "start_ms": 1797865994000,
+  "start_cst": "2026-12-21T23:13:14+08:00",
+  "end_ms": 1797871477970,
+  "end_cst": "2026-12-22T00:44:37+08:00",
+  "duration_seconds": 5484,
+  "last_event_ms": 1797871472050,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1797871777970,
+  "sealed": true,
+  "sealed_at": "2026-12-21T16:54:38.029Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797871532189:3732:69d4661d"
+  ],
+  "claimed_offline_margins": {
+    "1797871532189:3732:69d4661d": "post_stream"
+  },
+  "title": "onehour",
+  "title_history": [
+    "onehour"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1797865994000,
+      "cst": "2026-12-21T23:13:14+08:00",
+      "title": "onehour",
+      "area": "虚拟日常",
+      "source": "session_start"
+    }
+  ],
+  "counts": {
+    "raw_events": 760,
+    "laplace_events": 133,
+    "dm": 67,
+    "sticker": 48,
+    "sc": 2,
+    "guard": 2,
+    "gift": 14,
+    "parse_errors": 0,
+    "pre_stream": 0,
+    "post_stream": 1,
+    "offline_paid": 0
+  },
+  "identity_stats": {
+    "identified": 133,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "sticker": {
+        "identified": 48,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 14,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 67,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 2,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 2,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1797866032653,
+      "disconnected_at_ms": 1797871477970,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 760,
+  "committed_raw_bytes": 790128,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 12284,
+        "sha256": "ba23bbbb355633637d35fcd8f18a112950c8de8bc5e78ce5e672bc24faf74b8a",
+        "lines": 133
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 1652,
+        "sha256": "f7e7734b4c48451065950ed78cc266f6824b074970d478c34da0f870224bae59",
+        "lines": 91
+      }
+    }
+  }
+}
