@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261222-1635_moefrog_1797928525",
+  "session_dir": "20261222-1635",
+  "year_month": "2026-12",
+  "recorder_id": "moefrog",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1797928525,
+  "start_ms": 1797928525000,
+  "start_cst": "2026-12-22T16:35:25+08:00",
+  "end_ms": 1797935971996,
+  "end_cst": "2026-12-22T18:39:31+08:00",
+  "duration_seconds": 7447,
+  "last_event_ms": 1797935971996,
+  "end_time_quality": "exact_preparing",
+  "post_end_ms": 1797936271996,
+  "sealed": true,
+  "sealed_at": "2026-12-22T10:49:32.687Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797872025000:3906:e28d2b0b",
+    "1797927980538:4057:c1205bd4",
+    "1797928004900:4058:031841c2",
+    "1797928163750:4059:4fccfbd6",
+    "1797935983357:4060:344a3cd4",
+    "1797935985095:4061:ef44cb40",
+    "1797936136309:4062:ad847687",
+    "1797936138533:4063:fc4110e2",
+    "1797936140448:4064:b9394538",
+    "1797936142282:4065:8e84005c",
+    "1797936144244:4066:fcd5c471",
+    "1797936146152:4067:cba52e96",
+    "1797936148290:4068:5aa70705",
+    "1797936150034:4069:ac4c4554",
+    "1797936151815:4070:53df7876",
+    "1797936153768:4071:96c6cefb"
+  ],
+  "claimed_offline_margins": {
+    "1797872025000:3906:e28d2b0b": "offline_paid",
+    "1797927980538:4057:c1205bd4": "pre_stream",
+    "1797928004900:4058:031841c2": "pre_stream",
+    "1797928163750:4059:4fccfbd6": "pre_stream",
+    "1797935983357:4060:344a3cd4": "post_stream",
+    "1797935985095:4061:ef44cb40": "post_stream",
+    "1797936136309:4062:ad847687": "post_stream",
+    "1797936138533:4063:fc4110e2": "post_stream",
+    "1797936140448:4064:b9394538": "post_stream",
+    "1797936142282:4065:8e84005c": "post_stream",
+    "1797936144244:4066:fcd5c471": "post_stream",
+    "1797936146152:4067:cba52e96": "post_stream",
+    "1797936148290:4068:5aa70705": "post_stream",
+    "1797936150034:4069:ac4c4554": "post_stream",
+    "1797936151815:4070:53df7876": "post_stream",
+    "1797936153768:4071:96c6cefb": "post_stream"
+  },
+  "title": "onehour",
+  "title_history": [
+    "onehour"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1797928525000,
+      "cst": "2026-12-22T16:35:25+08:00",
+      "title": "onehour",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 10353,
+    "laplace_events": 1755,
+    "dm": 1119,
+    "sticker": 536,
+    "sc": 5,
+    "guard": 2,
+    "gift": 93,
+    "parse_errors": 0,
+    "pre_stream": 3,
+    "post_stream": 12,
+    "offline_paid": 1
+  },
+  "identity_stats": {
+    "identified": 1755,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 93,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1119,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 536,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 2,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 5,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1797928527615,
+      "disconnected_at_ms": 1797935971996,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 10353,
+  "committed_raw_bytes": 12896867,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 128014,
+        "sha256": "a2444b4b45670df434ebf19f1a67bf6e918ccd611b1b550dac87f720847a800f",
+        "lines": 1755
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 2996,
+        "sha256": "edf8a045ad40bc239048e351acaad6b1fa1941488dd1fc6af3b06d8741902abd",
+        "lines": 125
+      }
+    }
+  }
+}
