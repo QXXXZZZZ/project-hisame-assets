@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261222-1635_node-01_1797928525",
+  "session_dir": "20261222-1635",
+  "year_month": "2026-12",
+  "recorder_id": "node-01",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1797928525,
+  "start_ms": 1797928525000,
+  "start_cst": "2026-12-22T16:35:25+08:00",
+  "end_ms": 1797936012560,
+  "end_cst": "2026-12-22T18:40:12+08:00",
+  "duration_seconds": 7487.6,
+  "last_event_ms": 1797936005953,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1797936312560,
+  "sealed": true,
+  "sealed_at": "2026-12-22T10:50:12.609Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797936151815:3735:10896488"
+  ],
+  "claimed_offline_margins": {
+    "1797936151815:3735:10896488": "post_stream"
+  },
+  "title": "onehour",
+  "title_history": [
+    "onehour"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1797928525000,
+      "cst": "2026-12-22T16:35:25+08:00",
+      "title": "onehour",
+      "area": "虚拟日常",
+      "source": "session_start"
+    }
+  ],
+  "counts": {
+    "raw_events": 772,
+    "laplace_events": 79,
+    "dm": 50,
+    "sticker": 25,
+    "sc": 0,
+    "guard": 0,
+    "gift": 4,
+    "parse_errors": 0,
+    "pre_stream": 0,
+    "post_stream": 1,
+    "offline_paid": 0
+  },
+  "identity_stats": {
+    "identified": 79,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "sticker": {
+        "identified": 25,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 50,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 4,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1797928542051,
+      "disconnected_at_ms": 1797936012560,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 772,
+  "committed_raw_bytes": 661192,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 7250,
+        "sha256": "14d2b1ac88e3cd69dbfca289c888e0a8fb56bdaa7be69dada604ab655d713bef",
+        "lines": 79
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 2100,
+        "sha256": "d9856b4a3cc55d492d13028bb72eae5be3c697e967769760dda1b9bf8639969b",
+        "lines": 125
+      }
+    }
+  }
+}
