@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261223-1716_moefrog_1798017377",
+  "session_dir": "20261223-1716",
+  "year_month": "2026-12",
+  "recorder_id": "moefrog",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1798017377,
+  "start_ms": 1798017377000,
+  "start_cst": "2026-12-23T17:16:17+08:00",
+  "end_ms": 1798025275065,
+  "end_cst": "2026-12-23T19:27:55+08:00",
+  "duration_seconds": 7898.1,
+  "last_event_ms": 1798025275065,
+  "end_time_quality": "exact_preparing",
+  "post_end_ms": 1798025575065,
+  "sealed": true,
+  "sealed_at": "2026-12-23T11:37:55.846Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1797955513000:4123:1224ba07",
+    "1797955513000:4124:154b84fe",
+    "1797956889000:4175:9899bea0",
+    "1798017343536:4292:7a5eab2b",
+    "1798025277245:4293:212a7ee3",
+    "1798025279881:4294:0746599c",
+    "1798025281758:4295:1e959be0",
+    "1798025284128:4296:2de4c53c",
+    "1798025284771:4297:a8d1a5ec",
+    "1798025289910:4298:1df9791e",
+    "1798025290011:4299:d7d007b6",
+    "1798025292572:4300:0cd5fa07",
+    "1798025299187:4301:cfd40f1c",
+    "1798025304150:4302:9bc1f44a",
+    "1798025313007:4303:116f6969",
+    "1798025313892:4304:fde75381",
+    "1798025318309:4305:986f652a",
+    "1798025325657:4306:e0e88542",
+    "1798025326672:4307:a09c7e66",
+    "1798025336328:4308:08b44e99",
+    "1798025340887:4309:9ee9f7c5",
+    "1798025353322:4310:ce10668d",
+    "1798025359544:4311:e8652e98",
+    "1798025553751:4312:7e5679e1",
+    "1798025561342:4313:2ff28a4b"
+  ],
+  "claimed_offline_margins": {
+    "1797955513000:4123:1224ba07": "offline_paid",
+    "1797955513000:4124:154b84fe": "offline_paid",
+    "1797956889000:4175:9899bea0": "offline_paid",
+    "1798017343536:4292:7a5eab2b": "pre_stream",
+    "1798025277245:4293:212a7ee3": "post_stream",
+    "1798025279881:4294:0746599c": "post_stream",
+    "1798025281758:4295:1e959be0": "post_stream",
+    "1798025284128:4296:2de4c53c": "post_stream",
+    "1798025284771:4297:a8d1a5ec": "post_stream",
+    "1798025289910:4298:1df9791e": "post_stream",
+    "1798025290011:4299:d7d007b6": "post_stream",
+    "1798025292572:4300:0cd5fa07": "post_stream",
+    "1798025299187:4301:cfd40f1c": "post_stream",
+    "1798025304150:4302:9bc1f44a": "post_stream",
+    "1798025313007:4303:116f6969": "post_stream",
+    "1798025313892:4304:fde75381": "post_stream",
+    "1798025318309:4305:986f652a": "post_stream",
+    "1798025325657:4306:e0e88542": "post_stream",
+    "1798025326672:4307:a09c7e66": "post_stream",
+    "1798025336328:4308:08b44e99": "post_stream",
+    "1798025340887:4309:9ee9f7c5": "post_stream",
+    "1798025353322:4310:ce10668d": "post_stream",
+    "1798025359544:4311:e8652e98": "post_stream",
+    "1798025553751:4312:7e5679e1": "post_stream",
+    "1798025561342:4313:2ff28a4b": "post_stream"
+  },
+  "title": "下班没",
+  "title_history": [
+    "下班没"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1798017377000,
+      "cst": "2026-12-23T17:16:17+08:00",
+      "title": "下班没",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 11333,
+    "laplace_events": 1801,
+    "dm": 870,
+    "sticker": 758,
+    "sc": 29,
+    "guard": 6,
+    "gift": 138,
+    "parse_errors": 0,
+    "pre_stream": 1,
+    "post_stream": 21,
+    "offline_paid": 3
+  },
+  "identity_stats": {
+    "identified": 1801,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "guard": {
+        "identified": 6,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 138,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 870,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 758,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 29,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1798017378644,
+      "disconnected_at_ms": 1798025275065,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 11333,
+  "committed_raw_bytes": 13873628,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 133749,
+        "sha256": "3ede6134a585938f094b81dcfdac3a36b0884095f6d108a651f96351e6713181",
+        "lines": 1801
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 3160,
+        "sha256": "0b3fe64ee75f091f4e197fabb07027af6043b136957b0b2d9aae4a260308bbd0",
+        "lines": 132
+      }
+    }
+  }
+}
