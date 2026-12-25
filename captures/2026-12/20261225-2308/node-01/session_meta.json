@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261225-2308_node-01_1798211315",
+  "session_dir": "20261225-2308",
+  "year_month": "2026-12",
+  "recorder_id": "node-01",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1798211315,
+  "start_ms": 1798211315000,
+  "start_cst": "2026-12-25T23:08:35+08:00",
+  "end_ms": 1798212066383,
+  "end_cst": "2026-12-25T23:21:06+08:00",
+  "duration_seconds": 751.4,
+  "last_event_ms": 1798212096661,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1798212366383,
+  "sealed": true,
+  "sealed_at": "2026-12-25T15:31:06.511Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1798135895000:4418:ca18ec52",
+    "1798212100137:4562:819b7c81",
+    "1798212184248:4563:fbbfc9b8"
+  ],
+  "claimed_offline_margins": {
+    "1798135895000:4418:ca18ec52": "offline_paid",
+    "1798212100137:4562:819b7c81": "post_stream",
+    "1798212184248:4563:fbbfc9b8": "post_stream"
+  },
+  "title": "在游荡 打个电话",
+  "title_history": [
+    "Live_1907445415",
+    "在游荡 打个电话"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1798211315000,
+      "cst": "2026-12-25T23:08:35+08:00",
+      "title": "Live_1907445415",
+      "area": "",
+      "source": "session_start"
+    },
+    {
+      "ts_ms": 1798211341728,
+      "cst": "2026-12-25T23:09:01+08:00",
+      "title": "在游荡 打个电话",
+      "area": "聊天电台",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 1738,
+    "laplace_events": 256,
+    "dm": 139,
+    "sticker": 87,
+    "sc": 0,
+    "guard": 0,
+    "gift": 30,
+    "parse_errors": 0,
+    "pre_stream": 0,
+    "post_stream": 2,
+    "offline_paid": 1
+  },
+  "identity_stats": {
+    "identified": 256,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 30,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 87,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 139,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1798211316629,
+      "disconnected_at_ms": 1798212066383,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 1738,
+  "committed_raw_bytes": 1973157,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 19379,
+        "sha256": "f768559e272f729adea3d7bc2361f71fba834eef0492d2f7d19c315addac1aa0",
+        "lines": 256
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 485,
+        "sha256": "3269baebaf3359dca96a143b55c095c642d4f06fb5b4cacfec641ffa7af66640",
+        "lines": 14
+      }
+    }
+  }
+}
