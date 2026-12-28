@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261228-1501_node-01_1798441282",
+  "session_dir": "20261228-1501",
+  "year_month": "2026-12",
+  "recorder_id": "node-01",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1798441282,
+  "start_ms": 1798441282000,
+  "start_cst": "2026-12-28T15:01:22+08:00",
+  "end_ms": 1798455168867,
+  "end_cst": "2026-12-28T18:52:48+08:00",
+  "duration_seconds": 13886.9,
+  "last_event_ms": 1798455179655,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1798455468867,
+  "sealed": true,
+  "sealed_at": "2026-12-28T11:02:49.858Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1798297462000:4830:1146dea6",
+    "1798298391000:4831:a56dcf2d",
+    "1798375452000:5076:913e427a",
+    "1798379709000:5088:8f3dcdc3",
+    "1798387653000:5130:f91e0868",
+    "1798387653000:5131:89fde33d",
+    "1798403302000:5251:80d65f1e",
+    "1798441227371:5303:d0792ca8",
+    "1798455226392:5304:83f0a854"
+  ],
+  "claimed_offline_margins": {
+    "1798297462000:4830:1146dea6": "offline_paid",
+    "1798298391000:4831:a56dcf2d": "offline_paid",
+    "1798375452000:5076:913e427a": "offline_paid",
+    "1798379709000:5088:8f3dcdc3": "offline_paid",
+    "1798387653000:5130:f91e0868": "offline_paid",
+    "1798387653000:5131:89fde33d": "offline_paid",
+    "1798403302000:5251:80d65f1e": "offline_paid",
+    "1798441227371:5303:d0792ca8": "pre_stream",
+    "1798455226392:5304:83f0a854": "post_stream"
+  },
+  "title": "周一好",
+  "title_history": [
+    "Live_1907445415",
+    "周一好"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1798441282000,
+      "cst": "2026-12-28T15:01:22+08:00",
+      "title": "Live_1907445415",
+      "area": "",
+      "source": "session_start"
+    },
+    {
+      "ts_ms": 1798441319801,
+      "cst": "2026-12-28T15:01:59+08:00",
+      "title": "周一好",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 19424,
+    "laplace_events": 3006,
+    "dm": 1670,
+    "sticker": 1103,
+    "sc": 13,
+    "guard": 4,
+    "gift": 216,
+    "parse_errors": 0,
+    "pre_stream": 1,
+    "post_stream": 1,
+    "offline_paid": 7
+  },
+  "identity_stats": {
+    "identified": 3006,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 216,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 4,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 1103,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1670,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 13,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1798441283383,
+      "disconnected_at_ms": 1798455168867,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 19424,
+  "committed_raw_bytes": 23141260,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 217166,
+        "sha256": "fb8f5ddecbb4f5252c95123d6ba57e285b639847f363e1547afe5812256eec45",
+        "lines": 3006
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 5222,
+        "sha256": "8a00ef42f0be751d427f802746f94620673279535d09656feb7721172d87095d",
+        "lines": 232
+      }
+    }
+  }
+}
