@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261230-2301_node-01_1798642908",
+  "session_dir": "20261230-2301",
+  "year_month": "2026-12",
+  "recorder_id": "node-01",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1798642908,
+  "start_ms": 1798642908000,
+  "start_cst": "2026-12-30T23:01:48+08:00",
+  "end_ms": 1798650240213,
+  "end_cst": "2026-12-31T01:04:00+08:00",
+  "duration_seconds": 7332.2,
+  "last_event_ms": 1798650266210,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1798650540213,
+  "sealed": true,
+  "sealed_at": "2026-12-30T17:14:00.810Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1798613867000:5789:9cf4497b",
+    "1798642624627:5867:ac79d942",
+    "1798642674878:5868:0c81ab0a",
+    "1798642740637:5869:232a5b44",
+    "1798642800631:5870:a874b093",
+    "1798642850420:5871:519873e4",
+    "1798642859888:5872:aef90947",
+    "1798642862582:5873:b495c371",
+    "1798642878613:5874:40c22047",
+    "1798642881968:5875:a6b39561",
+    "1798642889354:5876:0151dfbe",
+    "1798642900680:5877:2f6ccd47",
+    "1798650271467:5878:db825c53",
+    "1798650277379:5879:ad0fc304",
+    "1798650279533:5880:715beba3",
+    "1798650288507:5881:32c09a1d",
+    "1798650297501:5882:972e4a37",
+    "1798650305494:5883:24a48e21",
+    "1798650310520:5884:eef92f51",
+    "1798650313483:5885:ad6dc71f",
+    "1798650319538:5886:d73896e7",
+    "1798650321478:5887:ca1bff0a",
+    "1798650327494:5888:09782a33",
+    "1798650330442:5889:d2adea81",
+    "1798650336295:5890:fbb89717",
+    "1798650339225:5891:497785f6",
+    "1798650344290:5892:b6aafbaf",
+    "1798650348221:5893:4874d7cd",
+    "1798650357240:5894:92c7fd27",
+    "1798650365251:5895:1635ea8e",
+    "1798650373222:5896:b5005a56",
+    "1798650381240:5897:e94f6ef9",
+    "1798650390242:5898:e91d28c5",
+    "1798650398247:5899:46b5e777",
+    "1798650407240:5900:83939c71",
+    "1798650416203:5901:ebecfa7c"
+  ],
+  "claimed_offline_margins": {
+    "1798613867000:5789:9cf4497b": "offline_paid",
+    "1798642624627:5867:ac79d942": "pre_stream",
+    "1798642674878:5868:0c81ab0a": "pre_stream",
+    "1798642740637:5869:232a5b44": "pre_stream",
+    "1798642800631:5870:a874b093": "pre_stream",
+    "1798642850420:5871:519873e4": "pre_stream",
+    "1798642859888:5872:aef90947": "pre_stream",
+    "1798642862582:5873:b495c371": "pre_stream",
+    "1798642878613:5874:40c22047": "pre_stream",
+    "1798642881968:5875:a6b39561": "pre_stream",
+    "1798642889354:5876:0151dfbe": "pre_stream",
+    "1798642900680:5877:2f6ccd47": "pre_stream",
+    "1798650271467:5878:db825c53": "post_stream",
+    "1798650277379:5879:ad0fc304": "post_stream",
+    "1798650279533:5880:715beba3": "post_stream",
+    "1798650288507:5881:32c09a1d": "post_stream",
+    "1798650297501:5882:972e4a37": "post_stream",
+    "1798650305494:5883:24a48e21": "post_stream",
+    "1798650310520:5884:eef92f51": "post_stream",
+    "1798650313483:5885:ad6dc71f": "post_stream",
+    "1798650319538:5886:d73896e7": "post_stream",
+    "1798650321478:5887:ca1bff0a": "post_stream",
+    "1798650327494:5888:09782a33": "post_stream",
+    "1798650330442:5889:d2adea81": "post_stream",
+    "1798650336295:5890:fbb89717": "post_stream",
+    "1798650339225:5891:497785f6": "post_stream",
+    "1798650344290:5892:b6aafbaf": "post_stream",
+    "1798650348221:5893:4874d7cd": "post_stream",
+    "1798650357240:5894:92c7fd27": "post_stream",
+    "1798650365251:5895:1635ea8e": "post_stream",
+    "1798650373222:5896:b5005a56": "post_stream",
+    "1798650381240:5897:e94f6ef9": "post_stream",
+    "1798650390242:5898:e91d28c5": "post_stream",
+    "1798650398247:5899:46b5e777": "post_stream",
+    "1798650407240:5900:83939c71": "post_stream",
+    "1798650416203:5901:ebecfa7c": "post_stream"
+  },
+  "title": "水师傅连吃带拿",
+  "title_history": [
+    "Live_1907445415",
+    "水师傅连吃带拿"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1798642908000,
+      "cst": "2026-12-30T23:01:48+08:00",
+      "title": "Live_1907445415",
+      "area": "",
+      "source": "session_start"
+    },
+    {
+      "ts_ms": 1798642932652,
+      "cst": "2026-12-30T23:02:12+08:00",
+      "title": "水师傅连吃带拿",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 12918,
+    "laplace_events": 1671,
+    "dm": 947,
+    "sticker": 622,
+    "sc": 6,
+    "guard": 0,
+    "gift": 96,
+    "parse_errors": 0,
+    "pre_stream": 11,
+    "post_stream": 24,
+    "offline_paid": 1
+  },
+  "identity_stats": {
+    "identified": 1671,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 96,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 947,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 622,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 6,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1798642909586,
+      "disconnected_at_ms": 1798650240213,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 12918,
+  "committed_raw_bytes": 14596892,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 126416,
+        "sha256": "d1d004ac42163697f81811214727aa7e63ae58e1058a2c63abd80377a3b82fca",
+        "lines": 1671
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 3006,
+        "sha256": "f92469ce864bbcec2a3f8fb7fcab08c63291c3bd049054284e5454c5763a06ba",
+        "lines": 124
+      }
+    }
+  }
+}
