@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20270101-1500_node-01_1798786832",
+  "session_dir": "20270101-1500",
+  "year_month": "2027-01",
+  "recorder_id": "node-01",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1798786832,
+  "start_ms": 1798786832000,
+  "start_cst": "2027-01-01T15:00:32+08:00",
+  "end_ms": 1798796252119,
+  "end_cst": "2027-01-01T17:37:32+08:00",
+  "duration_seconds": 9420.1,
+  "last_event_ms": 1798796256185,
+  "end_time_quality": "room_poll",
+  "post_end_ms": 1798796552119,
+  "sealed": true,
+  "sealed_at": "2027-01-01T09:47:32.364Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1798784498000:6325:95fca054"
+  ],
+  "claimed_offline_margins": {
+    "1798784498000:6325:95fca054": "offline_paid"
+  },
+  "title": "喔我醒了",
+  "title_history": [
+    "Live_1907445415",
+    "喔我醒了"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1798786832000,
+      "cst": "2027-01-01T15:00:32+08:00",
+      "title": "Live_1907445415",
+      "area": "",
+      "source": "session_start"
+    },
+    {
+      "ts_ms": 1798786850938,
+      "cst": "2027-01-01T15:00:50+08:00",
+      "title": "喔我醒了",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 12181,
+    "laplace_events": 2229,
+    "dm": 1441,
+    "sticker": 704,
+    "sc": 17,
+    "guard": 0,
+    "gift": 67,
+    "parse_errors": 0,
+    "pre_stream": 0,
+    "post_stream": 0,
+    "offline_paid": 1
+  },
+  "identity_stats": {
+    "identified": 2229,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 67,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1441,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 704,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 17,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1798786833770,
+      "disconnected_at_ms": 1798796252119,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 12181,
+  "committed_raw_bytes": 15683918,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 156008,
+        "sha256": "4dd9460410a7a0cc7bb6b2185de559d1056edbe58bbb3bbe8ee79530c64ad4fb",
+        "lines": 2229
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 3675,
+        "sha256": "bf431484994ac2685a0fc285389d4984892589ca48595f8a4e6d102af28b461a",
+        "lines": 158
+      }
+    }
+  }
+}
